@@ -1,0 +1,2350 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmare — Cuza Barber Club | Salon de Tuns &amp; Grooming</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (editorial barbershop) & Plus Jakarta Sans (UI & cifre) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            background-color: #F7F3EC;
+            color: #14110F;
+        }
+
+        .font-editorial {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Bandă decorativă clasică Barber Pole (roșu-crem-bleumarin) */
+        .barber-pole-strip {
+            height: 5px;
+            width: 100%;
+            background: repeating-linear-gradient(
+                -45deg,
+                #991B1B 0px,
+                #991B1B 12px,
+                #F7F3EC 12px,
+                #F7F3EC 22px,
+                #1E3A5F 22px,
+                #1E3A5F 34px,
+                #F7F3EC 34px,
+                #F7F3EC 44px
+            );
+        }
+
+        /* CONTRAST MAXIM GARANTAT PENTRU TOATE CÂMPURILE DE INPUT */
+        input,
+        select,
+        textarea,
+        input[type="text"],
+        input[type="tel"],
+        input[type="number"],
+        input[type="time"],
+        input[type="email"],
+        input[type="search"] {
+            background-color: #ffffff !important;
+            color: #181411 !important;
+            -webkit-text-fill-color: #181411 !important;
+            caret-color: #9e7432 !important;
+            border: 1.5px solid #D6CCC0 !important;
+            opacity: 1 !important;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #9E7432 !important;
+            outline: none !important;
+            box-shadow: 0 0 0 3px rgba(200, 155, 84, 0.22) !important;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #78716c !important;
+            -webkit-text-fill-color: #78716c !important;
+            opacity: 1 !important;
+        }
+
+        select option,
+        select optgroup {
+            background-color: #ffffff !important;
+            color: #181411 !important;
+        }
+
+        /* Carduri în stil registru de salon */
+        .salon-card {
+            background-color: #FFFFFF;
+            border: 1px solid #E5DDD0;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px -4px rgba(20, 17, 15, 0.06), 0 1px 3px 0 rgba(20, 17, 15, 0.04);
+        }
+
+        @keyframes fadeSlideUp {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-enter {
+            animation: fadeSlideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#C89B54]/30 selection:text-[#14110F]">
+
+    <!-- Bandă fină decorativă Barber Pole sus -->
+    <div class="barber-pole-strip" aria-hidden="true"></div>
+
+    <!-- =================================================================== -->
+    <!-- ANTET ATMOSFERIC DE SALON (ESPRESSO & ALAMĂ PERIATĂ)                -->
+    <!-- =================================================================== -->
+    <header class="bg-[#14110F] text-[#F7F3EC] sticky top-0 z-40 border-b border-[#C89B54]/35 shadow-xl shadow-[#14110F]/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between py-3.5 gap-3.5">
+                
+                <!-- STÂNGA: Emblemă Barbershop + Brand „Confirmare” & „Cuza Barber Club” -->
+                <div class="flex items-center justify-between gap-3 min-w-0">
+                    <div class="flex items-center gap-3.5 min-w-0">
+                        <!-- Emblemă SVG Foarfecă & Brici în ramă de alamă -->
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#29221E] to-[#1E1916] border border-[#C89B54]/60 flex items-center justify-center shadow-inner shrink-0 relative">
+                            <svg class="w-7 h-7 text-[#D9B166]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="6" cy="6" r="3"/>
+                                <circle cx="6" cy="18" r="3"/>
+                                <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+                                <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+                                <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <div class="min-w-0">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="font-editorial text-2xl sm:text-[26px] font-bold tracking-wide text-white leading-none">
+                                    Confir<span class="text-[#D9B166]">mare</span>
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#C89B54]/15 text-[#D9B166] border border-[#C89B54]/40" id="header-business-badge">
+                                    ✂️ Cuza Barber Club • 3 Posturi Active
+                                </span>
+                            </div>
+                            <p class="text-xs text-[#B8AFA4] truncate mt-1" id="header-subtitle">
+                                <span id="header-salon-inline">Cuza Barber Club</span> — Salon de Tuns &amp; Grooming • Registru Programări
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CENTRU: Comutator Principal (Interfață Frizer <-> Interfață Client) -->
+                <div class="flex items-center justify-center">
+                    <div role="tablist" aria-label="Comutator mod interfață" class="inline-flex items-center p-1 rounded-2xl bg-[#29221E] border border-[#C89B54]/30 w-full sm:w-auto">
+                        <button type="button" id="mode-btn-barber" onclick="switchPrimaryMode('barber')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 bg-[#C89B54] text-[#14110F] shadow-sm cursor-pointer">
+                            <span>✂️ Interfață Frizer</span>
+                        </button>
+                        <button type="button" id="mode-btn-client" onclick="switchPrimaryMode('client')" class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center justify-center gap-2 text-[#E5DDD0] hover:text-white relative cursor-pointer">
+                            <span>📱 Interfață Client</span>
+                            <span id="client-mode-alert-badge" class="hidden inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-[#D9B166] text-[#14110F] shadow-xs">
+                                <span class="w-1.5 h-1.5 rounded-full bg-[#991B1B] animate-ping"></span>
+                                <span id="client-mode-alert-count">1 Loc Liber!</span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- DREAPTA: Butoane Rapide & Resetare -->
+                <div id="header-barber-actions" class="flex flex-wrap items-center justify-between sm:justify-end gap-2">
+                    <button type="button" onclick="resetInitialData()" title="Resetează datele inițiale ale salonului" class="inline-flex items-center gap-1 px-2.5 py-2 rounded-xl text-xs font-semibold bg-[#1E1916] hover:bg-[#29221E] text-[#B8AFA4] hover:text-[#F7F3EC] border border-[#3B322C] transition cursor-pointer">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5 text-[#C89B54]"></i>
+                        <span class="hidden xl:inline">Reset</span>
+                    </button>
+
+                    <button type="button" onclick="openWaitlistModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-[#29221E] hover:bg-[#352C26] text-[#F7F3EC] border border-[#C89B54]/45 transition cursor-pointer">
+                        <i data-lucide="user-plus" class="w-3.5 h-3.5 text-[#D9B166]"></i>
+                        <span>+ Listă Așteptare</span>
+                    </button>
+
+                    <button type="button" onclick="openAppointmentModal()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-[#C89B54] to-[#D9B166] hover:from-[#D9B166] hover:to-[#E4C27D] text-[#14110F] shadow-md transition cursor-pointer">
+                        <i data-lucide="plus" class="w-4 h-4 stroke-[2.5]"></i>
+                        <span>+ Programare Nouă</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- CONȚINUT PRINCIPAL                                                  -->
+    <!-- =================================================================== -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+        <!-- =============================================================== -->
+        <!-- MOD 1: ✂️ INTERFAȚĂ FRIZER                                      -->
+        <!-- =============================================================== -->
+        <div id="primary-view-barber" class="space-y-6 animate-enter">
+
+            <!-- 4 Carduri KPI Registru de Salon -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                
+                <!-- Card 1: Venit Programat Azi -->
+                <div class="salon-card p-5 border-t-4 border-t-[#C89B54] relative overflow-hidden">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-bold text-[#6E6359] uppercase tracking-wider">Venit Programat Azi</span>
+                        <div class="w-9 h-9 rounded-xl bg-[#F7F3EC] text-[#9E7432] border border-[#E5DDD0] flex items-center justify-center">
+                            <i data-lucide="scissors" class="w-4 h-4"></i>
+                        </div>
+                    </div>
+                    <div class="mt-3 flex items-baseline gap-1.5 tabular-nums">
+                        <span id="kpi-scheduled-income" class="text-2xl sm:text-3xl font-extrabold text-[#14110F]">1.485</span>
+                        <span class="text-xs font-bold text-[#9E7432]">RON</span>
+                    </div>
+                    <p id="kpi-scheduled-subtitle" class="text-xs font-medium text-[#6E6359] mt-1.5 tabular-nums">11 programări active • medie 135 RON/client</p>
+                </div>
+
+                <!-- Card 2: Venit Recuperat Luna Aceasta -->
+                <div class="rounded-2xl p-5 bg-gradient-to-br from-[#F2F7F4] via-white to-[#F7F3EC] border border-emerald-700/25 border-t-4 border-t-emerald-700 shadow-sm relative overflow-hidden">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-bold text-emerald-900 uppercase tracking-wider">Venit Recuperat Luna Aceasta</span>
+                        <div class="w-9 h-9 rounded-xl bg-emerald-800 text-[#D9B166] shadow-xs flex items-center justify-center">
+                            <i data-lucide="trending-up" class="w-4 h-4"></i>
+                        </div>
+                    </div>
+                    <div class="mt-3 flex items-baseline gap-1.5 tabular-nums">
+                        <span id="kpi-recovered-income" class="text-2xl sm:text-3xl font-extrabold text-emerald-800">4.850</span>
+                        <span class="text-xs font-bold text-emerald-700">RON</span>
+                    </div>
+                    <p id="kpi-recovered-subtitle" class="text-xs font-semibold text-emerald-900/80 mt-1.5 tabular-nums">+34% față de luna trecută • 38 locuri salvate</p>
+                </div>
+
+                <!-- Card 3: Locuri Libere / Anulate -->
+                <div class="salon-card p-5 border-t-4 border-t-[#991B1B]">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-bold text-[#6E6359] uppercase tracking-wider">Locuri Libere / Anulate</span>
+                        <div class="w-9 h-9 rounded-xl bg-rose-50 text-[#991B1B] border border-rose-200/80 flex items-center justify-center">
+                            <i data-lucide="calendar-x" class="w-4 h-4"></i>
+                        </div>
+                    </div>
+                    <div class="mt-3 flex items-center gap-2.5 tabular-nums">
+                        <span id="kpi-free-count" class="text-2xl sm:text-3xl font-extrabold text-[#14110F]">0</span>
+                        <span id="kpi-free-alert" class="hidden px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-[#991B1B] border border-rose-200">160 RON de acoperit</span>
+                    </div>
+                    <p id="kpi-free-subtitle" class="text-xs font-medium text-[#6E6359] mt-1.5">Toate scaunele sunt rezervate</p>
+                </div>
+
+                <!-- Card 4: Rată Confirmare & Prezență -->
+                <div class="salon-card p-5 border-t-4 border-t-[#1E1916]">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-bold text-[#6E6359] uppercase tracking-wider">Rată Confirmare &amp; Prezență</span>
+                        <div class="w-9 h-9 rounded-xl bg-[#F7F3EC] text-[#14110F] border border-[#E5DDD0] flex items-center justify-center">
+                            <i data-lucide="award" class="w-4 h-4 text-[#9E7432]"></i>
+                        </div>
+                    </div>
+                    <div class="mt-3 flex items-baseline justify-between gap-2 tabular-nums">
+                        <span id="kpi-confirm-rate" class="text-2xl sm:text-3xl font-extrabold text-[#14110F]">94.2%</span>
+                        <span class="text-[11px] font-bold text-emerald-800">Excelent</span>
+                    </div>
+                    <div class="mt-2.5 w-full h-2 rounded-full bg-[#EFE9DF] overflow-hidden">
+                        <div id="kpi-confirm-bar" class="h-full rounded-full bg-gradient-to-r from-[#C89B54] to-emerald-700 transition-all duration-500" style="width: 94.2%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bară Navigare Salon (4 Tab-uri) -->
+            <div class="bg-[#EFE9DF] p-1.5 rounded-2xl border border-[#E5DDD0] flex items-center gap-1.5 overflow-x-auto">
+                <button type="button" onclick="switchBarberTab('dashboard')" id="tab-dashboard" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-2 whitespace-nowrap bg-[#14110F] text-[#D9B166] shadow-xs cursor-pointer">
+                    <span>✅ Confirmări</span>
+                    <span id="tab-confirmari-badge" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#C89B54]/20 text-[#F7F3EC] tabular-nums">11</span>
+                </button>
+                <button type="button" onclick="switchBarberTab('waitlist')" id="tab-waitlist" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap text-[#3B322C] hover:bg-white/60 cursor-pointer">
+                    <span>⏳ Listă de Așteptare</span>
+                    <span id="tab-waitlist-badge" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#C89B54]/25 text-[#14110F] tabular-nums">4</span>
+                </button>
+                <button type="button" onclick="switchBarberTab('clients')" id="tab-clients" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap text-[#3B322C] hover:bg-white/60 cursor-pointer">
+                    <span>👥 Clienți &amp; Istoric</span>
+                </button>
+                <button type="button" onclick="switchBarberTab('settings')" id="tab-settings" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap text-[#3B322C] hover:bg-white/60 cursor-pointer">
+                    <span>⚙️ Setări Automatizare</span>
+                </button>
+            </div>
+
+            <!-- =========================================================== -->
+            <!-- TAB 1: ✅ CONFIRMĂRI (REGISTRUL ZILNIC AL SALONULUI)        -->
+            <!-- =========================================================== -->
+            <section id="view-dashboard" class="space-y-5 animate-enter">
+                
+                <!-- Banner Recuperare Automată (Apare când un loc este anulat) -->
+                <div id="auto-recovery-banner" class="hidden rounded-2xl bg-gradient-to-r from-[#14110F] via-[#1E1916] to-[#29221E] text-[#F7F3EC] p-4 sm:p-5 border border-[#C89B54]/60 shadow-lg flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <div class="flex items-start sm:items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-[#C89B54]/20 border border-[#C89B54]/50 flex items-center justify-center shrink-0 text-[#D9B166]">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <div id="auto-recovery-banner-text" class="text-xs sm:text-sm leading-relaxed"></div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                        <button type="button" id="auto-recovery-view-client-btn" class="px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-[#F7F3EC] border border-white/20 font-semibold text-xs transition cursor-pointer">
+                            Vezi oferta în Interfață Client &rarr;
+                        </button>
+                        <button type="button" id="auto-recovery-banner-btn" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#C89B54] to-[#D9B166] hover:from-[#D9B166] hover:to-[#E4C27D] text-[#14110F] font-extrabold text-xs shadow-md transition cursor-pointer">
+                            ⚡ Alocă din Listă Acum
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card Registru Programări Azi -->
+                <div class="salon-card overflow-hidden">
+                    <div class="p-5 border-b border-[#E5DDD0] bg-gradient-to-r from-white to-[#FAF7F2] space-y-4">
+                        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2.5">
+                                    <h2 class="font-editorial text-2xl font-bold text-[#14110F]">Registru Confirmări — <span id="agenda-business-name">Cuza Barber Club</span></h2>
+                                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#F7F3EC] text-[#9E7432] border border-[#C89B54]/40">✂️ Frizerie &amp; Grooming</span>
+                                </div>
+                                <p class="text-xs text-[#6E6359] mt-0.5">Apasă pe <strong>Link Client ↗</strong> în dreptul oricărui client pentru a deschide pagina SMS primită pe telefonul său.</p>
+                            </div>
+
+                            <!-- Căutare rapidă -->
+                            <div class="relative w-full lg:w-72">
+                                <i data-lucide="search" class="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                                <input type="text" id="agenda-search" oninput="renderAppointmentsList()" placeholder="Caută client, telefon sau serviciu..." class="w-full pl-9 pr-3.5 py-2 rounded-xl text-xs">
+                            </div>
+                        </div>
+
+                        <!-- Filtre Rapide -->
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" onclick="setFilter('all')" id="flt-all" class="flt-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#14110F] text-[#D9B166] shadow-2xs transition cursor-pointer tabular-nums">Toate (11)</button>
+                            <button type="button" onclick="setFilter('confirmed')" id="flt-confirmed" class="flt-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F7F3EC] text-[#3B322C] border border-[#E5DDD0] hover:bg-[#EFE9DF] transition cursor-pointer tabular-nums">Confirmate</button>
+                            <button type="button" onclick="setFilter('pending')" id="flt-pending" class="flt-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F7F3EC] text-[#3B322C] border border-[#E5DDD0] hover:bg-[#EFE9DF] transition cursor-pointer tabular-nums">În Așteptare</button>
+                            <button type="button" onclick="setFilter('highrisk')" id="flt-highrisk" class="flt-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F7F3EC] text-[#3B322C] border border-[#E5DDD0] hover:bg-[#EFE9DF] transition cursor-pointer tabular-nums">Risc Ridicat</button>
+                            <button type="button" onclick="setFilter('cancelled_recovered')" id="flt-cancelled_recovered" class="flt-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F7F3EC] text-[#3B322C] border border-[#E5DDD0] hover:bg-[#EFE9DF] transition cursor-pointer tabular-nums">Anulate / Recuperate</button>
+                        </div>
+                    </div>
+
+                    <!-- Lista Programărilor -->
+                    <div id="appointments-list-container" class="divide-y divide-[#EFE9DF]">
+                        <!-- Randat dinamic din JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================== -->
+            <!-- TAB 2: ⏳ LISTĂ DE AȘTEPTARE                                -->
+            <!-- =========================================================== -->
+            <section id="view-waitlist" class="hidden space-y-5 animate-enter">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <h1 class="font-editorial text-2xl sm:text-3xl font-bold text-[#14110F]">Listă de Așteptare Prioritizată</h1>
+                        <p class="text-xs sm:text-sm text-[#6E6359] mt-0.5">Clienții care doresc loc astăzi la <strong>Cuza Barber Club</strong>, ordonați automat după <strong>Scor Potrivire (%)</strong>.</p>
+                    </div>
+                    <button type="button" onclick="openWaitlistModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-[#14110F] hover:bg-[#29221E] text-[#D9B166] border border-[#C89B54]/40 shadow-sm transition self-start sm:self-auto cursor-pointer">
+                        <i data-lucide="user-plus" class="w-4 h-4"></i>
+                        <span>+ Adaugă în Lista de Așteptare</span>
+                    </button>
+                </div>
+
+                <!-- Card Status Locuri Libere + Formular Inline Adăugare Rapidă -->
+                <div class="salon-card p-5 space-y-4">
+                    <div id="waitlist-free-slots-info" class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[#EFE9DF]">
+                        <!-- Populat dinamic -->
+                    </div>
+
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-[#9E7432] mb-2.5">+ Adaugă Rapid în Lista de Așteptare</div>
+                        <form onsubmit="handleQuickInlineWaitlist(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 items-end">
+                            <div>
+                                <label class="block text-[11px] font-bold text-[#3B322C] mb-1">Nume client *</label>
+                                <input type="text" id="inline-wl-name" required placeholder="ex. Vlad Marin" class="w-full rounded-xl px-3 py-2 text-xs">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-[#3B322C] mb-1">Telefon *</label>
+                                <input type="tel" id="inline-wl-phone" required placeholder="07xx xxx xxx" class="w-full rounded-xl px-3 py-2 text-xs">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-[#3B322C] mb-1">Pachet serviciu dorit</label>
+                                <select id="inline-wl-service" class="w-full rounded-xl px-3 py-2 text-xs">
+                                    <option value="Pachet VIP Tuns + Barbă + Tratament Capilar">Pachet VIP Tuns + Barbă + Tratament Capilar (160 RON)</option>
+                                    <option value="Pachet Complet Tată & Fiu">Pachet Complet Tată &amp; Fiu (180 RON)</option>
+                                    <option value="Tuns + Aranjat Barbă + Prosop Fierbinte">Tuns + Aranjat Barbă + Prosop Fierbinte (140 RON)</option>
+                                    <option value="Tuns Fade & Contur">Tuns Fade &amp; Contur (110 RON)</option>
+                                    <option value="Tuns Clasic & Styling">Tuns Clasic &amp; Styling (90 RON)</option>
+                                    <option value="Aranjat Barbă & Contur Brici">Aranjat Barbă &amp; Contur Brici (70 RON)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-[#3B322C] mb-1">Interval preferat</label>
+                                <select id="inline-wl-window" class="w-full rounded-xl px-3 py-2 text-xs">
+                                    <option value="13:00 - 17:00">13:00 - 17:00</option>
+                                    <option value="10:00 - 14:00">10:00 - 14:00</option>
+                                    <option value="Oricând azi">Oricând azi</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-[#3B322C] mb-1">Notă disponibilitate</label>
+                                <input type="text" id="inline-wl-note" placeholder="ex. Ajunge în 10 min" class="w-full rounded-xl px-3 py-2 text-xs">
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full py-2.5 px-3.5 rounded-xl text-xs font-extrabold bg-gradient-to-r from-[#C89B54] to-[#D9B166] hover:from-[#D9B166] hover:to-[#E4C27D] text-[#14110F] shadow-xs transition cursor-pointer">
+                                    + Adaugă Rapid
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Card Lista Candidaților Ordonați după Scor Potrivire (%) -->
+                <div class="salon-card overflow-hidden">
+                    <div class="p-5 border-b border-[#E5DDD0] bg-[#FAF7F2] flex flex-wrap items-center justify-between gap-2">
+                        <h2 class="font-editorial text-xl font-bold text-[#14110F]">Clienți în Așteptare (Prioritizare Automată)</h2>
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#F7F3EC] text-[#9E7432] border border-[#C89B54]/40">Ordonat după Scor Potrivire (%)</span>
+                    </div>
+                    <div id="waitlist-items-container" class="divide-y divide-[#EFE9DF]">
+                        <!-- Randat dinamic din JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================== -->
+            <!-- TAB 3: 👥 CLIENȚI & ISTORIC                                 -->
+            <!-- =========================================================== -->
+            <section id="view-clients" class="hidden space-y-5 animate-enter">
+                <div>
+                    <h1 class="font-editorial text-2xl sm:text-3xl font-bold text-[#14110F]">Agenda Clienților &amp; Istoric Prezență</h1>
+                    <p class="text-xs sm:text-sm text-[#6E6359] mt-0.5">Momentul trimiterii mesajului SMS de confirmare este stabilit automat pe baza istoricului fiecărui client.</p>
+                </div>
+
+                <div class="salon-card p-4 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
+                    <div class="relative flex-1 max-w-md">
+                        <i data-lucide="search" class="w-4 h-4 text-[#78716c] absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="clients-search" oninput="renderClientsView()" placeholder="Caută client după nume sau număr de telefon..." class="w-full pl-10 pr-4 py-2 rounded-xl text-xs sm:text-sm">
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                        <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-[#991B1B] font-bold border border-rose-200">Risc Ridicat &rarr; 24h înainte</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 font-bold border border-amber-200">Risc Mediu &rarr; 12h înainte</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 font-bold border border-emerald-200">Risc Scăzut &rarr; 6h înainte</span>
+                    </div>
+                </div>
+
+                <div class="salon-card overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-[#FAF7F2] border-b border-[#E5DDD0] text-[11px] font-bold uppercase tracking-wider text-[#6E6359]">
+                                    <th class="py-3.5 px-5">Client</th>
+                                    <th class="py-3.5 px-4">Telefon</th>
+                                    <th class="py-3.5 px-4 text-center">Vizite Salon</th>
+                                    <th class="py-3.5 px-4 text-center">Anulări Anterioare</th>
+                                    <th class="py-3.5 px-4">Risc Neprezentare</th>
+                                    <th class="py-3.5 px-5">Fereastră Confirmare Automată</th>
+                                </tr>
+                            </thead>
+                            <tbody id="clients-tbody" class="divide-y divide-[#EFE9DF] text-xs sm:text-sm">
+                                <!-- Randat dinamic din JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================================== -->
+            <!-- TAB 4: ⚙️ SETĂRI AUTOMATIZARE                               -->
+            <!-- =========================================================== -->
+            <section id="view-settings" class="hidden space-y-5 animate-enter max-w-4xl">
+                <div>
+                    <h1 class="font-editorial text-2xl sm:text-3xl font-bold text-[#14110F]">Setări Automatizare &amp; Profil Salon</h1>
+                    <p class="text-xs sm:text-sm text-[#6E6359] mt-0.5">Configurează detaliile salonului, alocarea automată la anulare și șablonul SMS trimis clienților.</p>
+                </div>
+
+                <div class="salon-card p-6 space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#EFE9DF]">
+                        <h2 class="font-editorial text-xl font-bold text-[#14110F] flex items-center gap-2">
+                            <i data-lucide="scissors" class="w-4 h-4 text-[#9E7432]"></i>
+                            Profil Salon &amp; Reguli Notificare
+                        </h2>
+
+                        <!-- Toggle Alocare Automată -->
+                        <label class="inline-flex items-center gap-2.5 cursor-pointer select-none bg-[#F7F3EC] px-3.5 py-2 rounded-xl border border-[#E5DDD0]">
+                            <input type="checkbox" id="cfg-auto-notify-toggle" class="w-4 h-4 rounded accent-[#9E7432] cursor-pointer">
+                            <span class="text-xs font-bold text-[#14110F]">Notificare automată listă așteptare la anulare</span>
+                        </label>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-[#3B322C] mb-1.5">Nume Salon (actualizează live site-ul)</label>
+                            <input type="text" id="cfg-business-name" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-[#3B322C] mb-1.5">Program salon</label>
+                            <input type="text" id="cfg-working-hours" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-[#3B322C] mb-1.5">Candidați notificați simultan</label>
+                            <select id="cfg-notify-top" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                                <option value="1">Top 1 candidat compatibil</option>
+                                <option value="2">Top 2 candidați compatibili</option>
+                                <option value="3">Top 3 candidați compatibili</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-[#EFE9DF]">
+                        <div>
+                            <label class="block text-xs font-bold text-[#991B1B] mb-1.5">Risc Ridicat (ore înainte)</label>
+                            <input type="number" id="cfg-hours-high" min="6" max="48" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-amber-800 mb-1.5">Risc Mediu (ore înainte)</label>
+                            <input type="number" id="cfg-hours-medium" min="4" max="36" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-emerald-800 mb-1.5">Risc Scăzut (ore înainte)</label>
+                            <input type="number" id="cfg-hours-low" min="2" max="24" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="salon-card p-6 space-y-4">
+                    <h2 class="font-editorial text-xl font-bold text-[#14110F] flex items-center gap-2">
+                        <i data-lucide="message-square" class="w-4 h-4 text-[#9E7432]"></i>
+                        Șablon Mesaj SMS (Loc Eliberat în Salon)
+                    </h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+                        <div>
+                            <label class="block text-xs font-bold text-[#3B322C] mb-1.5">Text mesaj personalizabil</label>
+                            <textarea id="cfg-sms-template" rows="4" oninput="renderSmsPreview()" class="w-full rounded-xl p-3 text-xs sm:text-sm"></textarea>
+                            <p class="text-[11px] text-[#6E6359] mt-1">Variabile disponibile: {afacere}, {ora}, {serviciu}, {pret}, {link}</p>
+                        </div>
+
+                        <div class="bg-[#F7F3EC] p-4 rounded-2xl border border-[#E5DDD0]">
+                            <div class="text-[11px] font-bold uppercase tracking-wider text-[#6E6359] mb-2">Previzualizare SMS • <span id="cfg-preview-sender">Cuza Barber Club</span></div>
+                            <div id="cfg-sms-preview" class="bg-white p-3.5 rounded-2xl rounded-tl-sm border border-[#E5DDD0] text-xs text-[#14110F] leading-relaxed shadow-2xs"></div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-[#EFE9DF] flex flex-wrap items-center justify-between gap-3">
+                        <button type="button" onclick="resetInitialData()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-[#F7F3EC] hover:bg-rose-50 text-[#3B322C] hover:text-[#991B1B] border border-[#E5DDD0] transition cursor-pointer">
+                            Resetează date inițiale
+                        </button>
+                        <button type="button" onclick="saveSettingsForm()" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-[#14110F] hover:bg-[#29221E] text-[#D9B166] border border-[#C89B54]/40 shadow-xs transition cursor-pointer">
+                            Salvează Setările
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- MOD 2: 📱 INTERFAȚĂ CLIENT (PAGINA MOBILĂ A SALONULUI)          -->
+        <!-- =============================================================== -->
+        <div id="primary-view-client" class="hidden max-w-[440px] mx-auto space-y-4 animate-enter">
+            
+            <!-- Selector Discret: Vizualizează ca Client cu programare / Client din lista de așteptare -->
+            <div class="salon-card p-4 space-y-2.5">
+                <div class="flex items-center justify-between">
+                    <label for="client-portal-selector" class="text-[11px] font-bold uppercase tracking-wider text-[#6E6359] flex items-center gap-1.5">
+                        <i data-lucide="smartphone" class="w-4 h-4 text-[#9E7432]"></i>
+                        <span>Vizualizează ca:</span>
+                    </label>
+                    <button type="button" onclick="switchPrimaryMode('barber')" class="text-xs font-bold text-[#9E7432] hover:text-[#14110F] cursor-pointer">
+                        &larr; Înapoi la Confirmări
+                    </button>
+                </div>
+                <select id="client-portal-selector" onchange="handleClientPersonaChange()" class="w-full rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+                    <!-- Populat dinamic -->
+                </select>
+            </div>
+
+            <!-- CADRU PAGINĂ MOBILĂ CUZA BARBER CLUB -->
+            <div class="rounded-[2.5rem] p-2.5 bg-gradient-to-b from-[#29221E] via-[#14110F] to-[#0B0908] shadow-2xl shadow-[#14110F]/35 border border-[#C89B54]/45">
+                <div class="bg-[#FAF7F2] rounded-[2rem] overflow-hidden flex flex-col">
+                    
+                    <!-- Status Bar Mobil -->
+                    <div class="bg-[#14110F] text-[#F7F3EC] px-6 pt-3 pb-2.5 flex items-center justify-between text-[11px] font-semibold tabular-nums">
+                        <span>09:41</span>
+                        <div class="flex items-center gap-1.5 bg-[#29221E] border border-[#C89B54]/30 px-3 py-1 rounded-full text-[#E5DDD0] text-[10px]">
+                            <i data-lucide="lock" class="w-2.5 h-2.5 text-[#D9B166]"></i>
+                            <span id="client-mobile-url">confirmare.ro/cuza/andrei-1400</span>
+                        </div>
+                        <div class="flex items-center gap-1">
+                            <i data-lucide="wifi" class="w-3.5 h-3.5"></i>
+                            <i data-lucide="battery-full" class="w-4 h-4 text-emerald-400"></i>
+                        </div>
+                    </div>
+
+                    <!-- Bandă fină barber-pole -->
+                    <div class="barber-pole-strip" aria-hidden="true"></div>
+
+                    <!-- Antet Barbershop Clasic Cuza Barber Club -->
+                    <div class="bg-gradient-to-br from-[#14110F] via-[#1E1916] to-[#29221E] text-[#F7F3EC] px-5 py-5 border-b border-[#C89B54]/35">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-12 h-12 rounded-2xl bg-[#C89B54]/15 border border-[#C89B54]/50 flex items-center justify-center text-[#D9B166] shrink-0">
+                                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="6" cy="6" r="3"/>
+                                    <circle cx="6" cy="18" r="3"/>
+                                    <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+                                    <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+                                    <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+                                </svg>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="flex items-center gap-2">
+                                    <h2 class="font-editorial text-2xl font-bold tracking-wide text-white leading-none" id="client-portal-salon-name">Cuza Barber Club</h2>
+                                </div>
+                                <p class="text-[11px] text-[#D9B166] font-medium mt-1 flex items-center gap-1.5">
+                                    <i data-lucide="clock" class="w-3 h-3"></i>
+                                    <span id="client-portal-hours">Program 09:00 – 20:00</span>
+                                </p>
+                                <p class="text-[11px] text-[#B8AFA4] mt-0.5 flex items-center gap-1.5">
+                                    <i data-lucide="map-pin" class="w-3 h-3 text-[#C89B54]"></i>
+                                    <span>Str. Cuza Vodă nr. 14 • Salon de Tuns &amp; Grooming</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Sub-tab-uri în pagina mobilă a salonului -->
+                        <div class="mt-4 grid grid-cols-2 gap-1.5 bg-white/10 p-1 rounded-xl">
+                            <button type="button" id="client-subtab-offer" onclick="switchClientSubtab('offer')" class="py-2 px-2.5 rounded-lg text-[11px] font-bold bg-[#C89B54] text-[#14110F] shadow-2xs transition cursor-pointer">
+                                Confirmare / Ofertă
+                            </button>
+                            <button type="button" id="client-subtab-join" onclick="switchClientSubtab('join')" class="py-2 px-2.5 rounded-lg text-[11px] font-semibold text-[#E5DDD0] hover:text-white transition cursor-pointer">
+                                Intră pe Lista de Așteptare
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- TAB A: CONFIRMARE PROGRAMARE / OFERTĂ LOC ELIBERAT -->
+                    <div id="client-view-offer" class="p-5 space-y-4">
+                        <!-- Randat dinamic -->
+                    </div>
+
+                    <!-- TAB B: AUTO-ÎNSCRIERE ÎN LISTA DE AȘTEPTARE -->
+                    <div id="client-view-join" class="hidden p-5 space-y-4">
+                        <div>
+                            <h3 class="font-editorial text-xl font-bold text-[#14110F]">Intră pe Lista de Așteptare <span id="client-join-salon-title">Cuza Barber Club</span></h3>
+                            <p class="text-xs text-[#6E6359] mt-1">Primești SMS instantaneu de la <strong id="client-join-salon-desc">Cuza Barber Club</strong> dacă un client își anulează programarea astăzi.</p>
+                        </div>
+
+                        <form id="form-client-self-waitlist" onsubmit="handleClientSelfJoinWaitlist(event)" class="space-y-3">
+                            <div>
+                                <label for="self-wl-name" class="block text-xs font-bold text-[#3B322C] mb-1">Numele tău *</label>
+                                <input type="text" id="self-wl-name" required placeholder="ex. Alexandru Popa" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                            </div>
+
+                            <div>
+                                <label for="self-wl-phone" class="block text-xs font-bold text-[#3B322C] mb-1">Număr de telefon (pentru SMS) *</label>
+                                <input type="tel" id="self-wl-phone" required placeholder="ex. 0740 112 233" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                            </div>
+
+                            <div>
+                                <label for="self-wl-service" class="block text-xs font-bold text-[#3B322C] mb-1">Pachet serviciu dorit *</label>
+                                <select id="self-wl-service" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                                    <option value="Pachet VIP Tuns + Barbă + Tratament Capilar">Pachet VIP Tuns + Barbă + Tratament Capilar (160 RON)</option>
+                                    <option value="Pachet Complet Tată & Fiu">Pachet Complet Tată &amp; Fiu (180 RON)</option>
+                                    <option value="Tuns + Aranjat Barbă + Prosop Fierbinte">Tuns + Aranjat Barbă + Prosop Fierbinte (140 RON)</option>
+                                    <option value="Tuns Fade & Contur">Tuns Fade &amp; Contur (110 RON)</option>
+                                    <option value="Tuns Clasic & Styling">Tuns Clasic &amp; Styling (90 RON)</option>
+                                    <option value="Aranjat Barbă & Contur Brici">Aranjat Barbă &amp; Contur Brici (70 RON)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="self-wl-window" class="block text-xs font-bold text-[#3B322C] mb-1">Interval preferat astăzi *</label>
+                                <select id="self-wl-window" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                                    <option value="13:00 - 17:00">După-amiază (13:00 - 17:00)</option>
+                                    <option value="10:00 - 14:00">Dimineață / Prânz (10:00 - 14:00)</option>
+                                    <option value="Oricând azi">Flexibil oricând astăzi</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#C89B54] to-[#D9B166] hover:from-[#D9B166] hover:to-[#E4C27D] text-[#14110F] font-extrabold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+                                Înscrie-mă pe Lista de Așteptare
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Footer Mobil Salon -->
+                    <div class="bg-[#EFE9DF] px-5 py-3 border-t border-[#E5DDD0] flex items-center justify-between text-[11px] text-[#6E6359]">
+                        <span>Confirmare printr-o singură atingere</span>
+                        <span class="font-editorial font-bold text-sm text-[#14110F]">Confirmare</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- MODAL 1: ADAUGĂ ÎN LISTA DE AȘTEPTARE (FRIZER)                      -->
+    <!-- =================================================================== -->
+    <div id="modal-waitlist" class="hidden fixed inset-0 z-50 bg-[#14110F]/65 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-[#E5DDD0] animate-enter">
+            <div class="flex items-center justify-between pb-3.5 border-b border-[#EFE9DF]">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-[#F7F3EC] text-[#9E7432] border border-[#C89B54]/40 flex items-center justify-center">
+                        <i data-lucide="user-plus" class="w-4 h-4"></i>
+                    </div>
+                    <h3 class="font-editorial text-xl font-bold text-[#14110F]">Adaugă în Lista de Așteptare</h3>
+                </div>
+                <button type="button" onclick="closeModal('modal-waitlist')" class="text-[#6E6359] hover:text-[#14110F] p-1 cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <form id="form-add-waitlist" onsubmit="handleAddWaitlist(event)" class="space-y-4 mt-4">
+                <div>
+                    <label for="wl-name" class="block text-xs font-bold text-[#3B322C] mb-1">Nume client *</label>
+                    <input type="text" id="wl-name" required placeholder="ex. Vlad Marin" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                </div>
+
+                <div>
+                    <label for="wl-phone" class="block text-xs font-bold text-[#3B322C] mb-1">Telefon *</label>
+                    <input type="tel" id="wl-phone" required placeholder="ex. 0745 123 456" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                </div>
+
+                <div>
+                    <label for="wl-service" class="block text-xs font-bold text-[#3B322C] mb-1">Pachet serviciu dorit *</label>
+                    <select id="wl-service" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                        <option value="Pachet VIP Tuns + Barbă + Tratament Capilar">Pachet VIP Tuns + Barbă + Tratament Capilar (160 RON)</option>
+                        <option value="Pachet Complet Tată & Fiu">Pachet Complet Tată &amp; Fiu (180 RON)</option>
+                        <option value="Tuns + Aranjat Barbă + Prosop Fierbinte">Tuns + Aranjat Barbă + Prosop Fierbinte (140 RON)</option>
+                        <option value="Tuns Fade & Contur">Tuns Fade &amp; Contur (110 RON)</option>
+                        <option value="Tuns Clasic & Styling">Tuns Clasic &amp; Styling (90 RON)</option>
+                        <option value="Aranjat Barbă & Contur Brici">Aranjat Barbă &amp; Contur Brici (70 RON)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="wl-window" class="block text-xs font-bold text-[#3B322C] mb-1">Interval orar preferat *</label>
+                    <select id="wl-window" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                        <option value="13:00 - 17:00">După-amiază (13:00 - 17:00)</option>
+                        <option value="10:00 - 14:00">Dimineață / Prânz (10:00 - 14:00)</option>
+                        <option value="Oricând azi">Flexibil oricând astăzi</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="wl-note" class="block text-xs font-bold text-[#3B322C] mb-1">Notă disponibilitate</label>
+                    <input type="text" id="wl-note" placeholder="ex. Poate ajunge în 15 minute la salon" class="w-full rounded-xl px-3.5 py-2.5 text-sm">
+                </div>
+
+                <div class="flex justify-end gap-2 pt-3 border-t border-[#EFE9DF]">
+                    <button type="button" onclick="closeModal('modal-waitlist')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-[#F7F3EC] text-[#3B322C] hover:bg-[#EFE9DF] border border-[#E5DDD0] cursor-pointer">
+                        Anulează
+                    </button>
+                    <button type="submit" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-[#14110F] hover:bg-[#29221E] text-[#D9B166] shadow-xs cursor-pointer">
+                        Adaugă în Listă
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- MODAL 2: PROGRAMARE NOUĂ (FRIZER)                                   -->
+    <!-- =================================================================== -->
+    <div id="modal-appointment" class="hidden fixed inset-0 z-50 bg-[#14110F]/65 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-[#E5DDD0] animate-enter">
+            <div class="flex items-center justify-between pb-3.5 border-b border-[#EFE9DF]">
+                <h3 class="font-editorial text-xl font-bold text-[#14110F]">Programare Nouă — Cuza Barber Club</h3>
+                <button type="button" onclick="closeModal('modal-appointment')" class="text-[#6E6359] hover:text-[#14110F] p-1 cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <form id="form-add-appointment" onsubmit="handleAddAppointment(event)" class="space-y-4 mt-4">
+                <div>
+                    <label for="apt-name" class="block text-xs font-bold text-[#3B322C] mb-1">Nume client *</label>
+                    <input type="text" id="apt-name" required placeholder="ex. Radu Ionescu" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="apt-phone" class="block text-xs font-bold text-[#3B322C] mb-1">Telefon *</label>
+                        <input type="tel" id="apt-phone" required placeholder="07xx xxx xxx" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                    </div>
+                    <div>
+                        <label for="apt-time" class="block text-xs font-bold text-[#3B322C] mb-1">Ora *</label>
+                        <input type="time" id="apt-time" required value="19:30" class="w-full rounded-xl px-3.5 py-2 text-sm">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="apt-service" class="block text-xs font-bold text-[#3B322C] mb-1">Pachet serviciu</label>
+                        <select id="apt-service" onchange="updateAptPrice()" class="w-full rounded-xl px-3 py-2 text-sm">
+                            <option value="Pachet VIP Tuns + Barbă + Tratament Capilar" data-price="160" data-dur="60 min">Pachet VIP Tuns + Barbă + Tratament Capilar (60 min)</option>
+                            <option value="Pachet Complet Tată & Fiu" data-price="180" data-dur="60 min">Pachet Complet Tată &amp; Fiu (60 min)</option>
+                            <option value="Tuns + Aranjat Barbă + Prosop Fierbinte" data-price="140" data-dur="60 min">Tuns + Aranjat Barbă + Prosop Fierbinte (60 min)</option>
+                            <option value="Tuns Fade & Contur" data-price="110" data-dur="45 min">Tuns Fade &amp; Contur (45 min)</option>
+                            <option value="Tuns Clasic & Styling" data-price="90" data-dur="45 min">Tuns Clasic &amp; Styling (45 min)</option>
+                            <option value="Aranjat Barbă & Contur Brici" data-price="70" data-dur="30 min">Aranjat Barbă &amp; Contur Brici (30 min)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="apt-price" class="block text-xs font-bold text-[#3B322C] mb-1">Tarif (RON)</label>
+                        <input type="number" id="apt-price" required value="160" min="10" class="w-full rounded-xl px-3 py-2 text-sm">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="apt-risk" class="block text-xs font-bold text-[#3B322C] mb-1">Risc Neprezentare (istoric client)</label>
+                    <select id="apt-risk" class="w-full rounded-xl px-3 py-2 text-sm">
+                        <option value="low">Risc Scăzut — Client fidel fără anulări</option>
+                        <option value="medium">Risc Mediu — Client nou fără istoric</option>
+                        <option value="high">Risc Ridicat — Anulări tardive în istoric</option>
+                    </select>
+                </div>
+
+                <div class="flex justify-end gap-2 pt-3 border-t border-[#EFE9DF]">
+                    <button type="button" onclick="closeModal('modal-appointment')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-[#F7F3EC] text-[#3B322C] hover:bg-[#EFE9DF] border border-[#E5DDD0] cursor-pointer">
+                        Anulează
+                    </button>
+                    <button type="submit" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-[#C89B54] to-[#D9B166] text-[#14110F] shadow-xs cursor-pointer">
+                        Salvează Programarea
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- MODAL 3: DETALII RISC NEPREZENTARE                                  -->
+    <!-- =================================================================== -->
+    <div id="modal-risk-info" class="hidden fixed inset-0 z-50 bg-[#14110F]/65 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-[#E5DDD0] animate-enter">
+            <div class="flex items-center justify-between pb-3.5 border-b border-[#EFE9DF]">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-[#F7F3EC] text-[#9E7432] border border-[#C89B54]/40 flex items-center justify-center">
+                        <i data-lucide="shield-alert" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-editorial text-xl font-bold text-[#14110F]">Evaluare Risc Neprezentare</h3>
+                        <p id="risk-modal-subtitle" class="text-xs text-[#6E6359]"></p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeModal('modal-risk-info')" class="text-[#6E6359] hover:text-[#14110F] p-1 cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="py-4 space-y-3 text-xs sm:text-sm text-[#3B322C]">
+                <div id="risk-modal-badge-row" class="flex items-center justify-between bg-[#FAF7F2] p-3 rounded-xl border border-[#E5DDD0]"></div>
+                <div class="bg-[#FAF7F2] p-3 rounded-xl border border-[#E5DDD0]">
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-[#6E6359] mb-1">Factori analizați în registru:</div>
+                    <p id="risk-modal-reason" class="font-semibold text-[#14110F]"></p>
+                </div>
+                <div class="bg-[#F7F3EC] p-3 rounded-xl border border-[#C89B54]/40 text-xs text-[#14110F]">
+                    <strong>Regulă automată aplicată:</strong> <span id="risk-modal-action"></span>
+                </div>
+            </div>
+            <div class="flex justify-end pt-2">
+                <button type="button" onclick="closeModal('modal-risk-info')" class="px-4 py-2 rounded-xl text-xs font-bold bg-[#14110F] text-[#D9B166] hover:bg-[#29221E] cursor-pointer">
+                    Am înțeles
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Container Notificări Toast -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- =================================================================== -->
+    <!-- LOGICA JAVASCRIPT COMPLETĂ (CHEIE: confirmare_barber_v3_state)      -->
+    <!-- =================================================================== -->
+    <script>
+        const STATE_STORAGE_KEY = 'confirmare_barber_v3_state';
+
+        const INITIAL_DATA = {
+            businessName: 'Cuza Barber Club',
+            workingHours: 'Program 09:00 – 20:00',
+            recoveredMonthBase: 4850,
+            recoveredSlotsMonthBase: 38,
+            settings: {
+                autoNotifyOnCancel: true,
+                notifyTopCount: '3',
+                hoursHigh: 24,
+                hoursMedium: 12,
+                hoursLow: 6,
+                smsTemplate: '{afacere}: S-a eliberat un loc azi la ora {ora} ({serviciu} - {pret} RON). Rezervă rapid: {link}'
+            },
+            appointments: [
+                {
+                    id: 'apt-1',
+                    time: '09:00',
+                    duration: '45 min',
+                    client: 'Mihai P.',
+                    phone: '0741 882 310',
+                    visitsTag: '16 vizite',
+                    service: 'Tuns Clasic & Styling',
+                    price: 90,
+                    risk: 'low',
+                    riskReason: '16 vizite finalizate fără nicio anulare',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-2',
+                    time: '10:00',
+                    duration: '60 min',
+                    client: 'Bogdan R.',
+                    phone: '0742 331 904',
+                    visitsTag: '11 vizite',
+                    service: 'Tuns + Aranjat Barbă + Prosop Fierbinte',
+                    price: 140,
+                    risk: 'low',
+                    riskReason: 'Client recurent la fiecare 3 săptămâni',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-3',
+                    time: '11:00',
+                    duration: '60 min',
+                    client: 'Vlad C.',
+                    phone: '0755 209 441',
+                    visitsTag: 'Client nou',
+                    service: 'Pachet Complet Tată & Fiu',
+                    price: 180,
+                    risk: 'medium',
+                    riskReason: 'Client nou fără istoric anterior în salon',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-4',
+                    time: '12:00',
+                    duration: '45 min',
+                    client: 'Denis V.',
+                    phone: '0729 614 228',
+                    visitsTag: '8 vizite',
+                    service: 'Tuns Fade & Contur',
+                    price: 110,
+                    risk: 'low',
+                    riskReason: 'Prezență confirmată prin SMS azi dimineață',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-5',
+                    time: '13:00',
+                    duration: '30 min',
+                    client: 'Răzvan K.',
+                    phone: '0748 119 502',
+                    visitsTag: '14 vizite',
+                    service: 'Aranjat Barbă & Contur Brici',
+                    price: 70,
+                    risk: 'low',
+                    riskReason: 'Client fidel cu 14 vizite consecutive',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-6',
+                    time: '14:00',
+                    duration: '60 min',
+                    client: 'Andrei M.',
+                    phone: '0742 118 904',
+                    visitsTag: '6 vizite • 2 anulări',
+                    service: 'Pachet VIP Tuns + Barbă + Tratament Capilar',
+                    price: 160,
+                    risk: 'high',
+                    riskReason: '2 anulări tardive în ultimele 60 de zile',
+                    status: 'pending'
+                },
+                {
+                    id: 'apt-7',
+                    time: '15:00',
+                    duration: '60 min',
+                    client: 'Cristian D.',
+                    phone: '0766 304 119',
+                    visitsTag: '9 vizite',
+                    service: 'Tuns + Aranjat Barbă + Prosop Fierbinte',
+                    price: 140,
+                    risk: 'low',
+                    riskReason: 'Confirmă constant în primele 5 minute de la SMS',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-8',
+                    time: '16:00',
+                    duration: '60 min',
+                    client: 'Marius T.',
+                    phone: '0731 702 885',
+                    visitsTag: '18 vizite',
+                    service: 'Pachet Complet Tată & Fiu',
+                    price: 180,
+                    risk: 'low',
+                    riskReason: 'Client fidel fără întârzieri',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-9',
+                    time: '17:00',
+                    duration: '60 min',
+                    client: 'George S.',
+                    phone: '0728 950 773',
+                    visitsTag: '4 vizite',
+                    service: 'Pachet VIP Tuns + Barbă + Tratament Capilar',
+                    price: 160,
+                    risk: 'medium',
+                    riskReason: 'Programare efectuată cu 12 zile în urmă',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-10',
+                    time: '18:00',
+                    duration: '45 min',
+                    client: 'Paul L.',
+                    phone: '0752 440 198',
+                    visitsTag: '9 vizite',
+                    service: 'Tuns Fade & Contur',
+                    price: 110,
+                    risk: 'low',
+                    riskReason: 'Istoric impecabil (9 din 9 programări onorate)',
+                    status: 'confirmed'
+                },
+                {
+                    id: 'apt-11',
+                    time: '19:00',
+                    duration: '60 min',
+                    client: 'Tudor N.',
+                    phone: '0740 829 311',
+                    visitsTag: '12 vizite',
+                    service: 'Tuns + Aranjat Barbă + Prosop Fierbinte',
+                    price: 145,
+                    risk: 'low',
+                    riskReason: 'Client fidel la programările de seară',
+                    status: 'confirmed'
+                }
+            ],
+            waitlist: [
+                {
+                    id: 'wl-1',
+                    name: 'Radu T.',
+                    phone: '0744 192 508',
+                    service: 'Pachet VIP Tuns + Barbă + Tratament Capilar',
+                    window: '13:00 - 17:00',
+                    note: 'Lucrează la 5 min de salon, ajunge imediat',
+                    reasons: ['Serviciu identic', 'Disponibil 13:00–17:00', 'Răspuns rapid'],
+                    matchScore: 96,
+                    offerSent: false
+                },
+                {
+                    id: 'wl-2',
+                    name: 'Mihai D.',
+                    phone: '0721 673 840',
+                    service: 'Tuns + Aranjat Barbă + Prosop Fierbinte',
+                    window: '13:00 - 17:00',
+                    note: 'Disponibil flexibil după-amiaza',
+                    reasons: ['Disponibil 13:00–17:00', 'Client fidel', 'Durată compatibilă'],
+                    matchScore: 91,
+                    offerSent: false
+                },
+                {
+                    id: 'wl-3',
+                    name: 'Vlad P.',
+                    phone: '0739 510 294',
+                    service: 'Tuns Fade & Contur',
+                    window: 'Oricând azi',
+                    note: 'Răspunde rapid la SMS, preferă după-amiaza',
+                    reasons: ['Flexibil oricând azi', 'Răspuns rapid'],
+                    matchScore: 84,
+                    offerSent: false
+                },
+                {
+                    id: 'wl-4',
+                    name: 'Cristian B.',
+                    phone: '0761 904 112',
+                    service: 'Tuns Clasic & Styling',
+                    window: '10:00 - 14:00',
+                    note: 'Disponibil în pauza de prânz',
+                    reasons: ['Interval 10:00–14:00', 'Fără anulări'],
+                    matchScore: 76,
+                    offerSent: false
+                }
+            ],
+            clients: [
+                { id: 'c-1', name: 'Andrei M.', phone: '0742 118 904', totalVisits: 6, pastCancels: 2, riskLevel: 'high' },
+                { id: 'c-2', name: 'Mihai P.', phone: '0741 882 310', totalVisits: 16, pastCancels: 0, riskLevel: 'low' },
+                { id: 'c-3', name: 'Vlad C.', phone: '0755 209 441', totalVisits: 1, pastCancels: 0, riskLevel: 'medium' },
+                { id: 'c-4', name: 'Cristian D.', phone: '0766 304 119', totalVisits: 9, pastCancels: 0, riskLevel: 'low' },
+                { id: 'c-5', name: 'George S.', phone: '0728 950 773', totalVisits: 4, pastCancels: 1, riskLevel: 'medium' },
+                { id: 'c-6', name: 'Radu T.', phone: '0744 192 508', totalVisits: 12, pastCancels: 0, riskLevel: 'low' },
+                { id: 'c-7', name: 'Marius T.', phone: '0731 702 885', totalVisits: 18, pastCancels: 0, riskLevel: 'low' }
+            ]
+        };
+
+        let state = null;
+        let currentPrimaryMode = 'barber';
+        let currentBarberTab = 'dashboard';
+        let currentClientSubtab = 'offer';
+        let selectedClientPersona = 'apt:apt-6';
+        let activeFilter = 'all';
+
+        // ===================================================================
+        // INIȚIALIZARE DEFENSIVĂ & PERSISTENȚĂ LOCALSTORAGE
+        // ===================================================================
+        function loadDefensiveState() {
+            try {
+                const raw = localStorage.getItem(STATE_STORAGE_KEY);
+                if (!raw) {
+                    state = JSON.parse(JSON.stringify(INITIAL_DATA));
+                    persistState();
+                    return;
+                }
+                const parsed = JSON.parse(raw);
+                state = {
+                    businessName: typeof parsed.businessName === 'string' ? parsed.businessName : INITIAL_DATA.businessName,
+                    workingHours: typeof parsed.workingHours === 'string' ? parsed.workingHours : INITIAL_DATA.workingHours,
+                    recoveredMonthBase: typeof parsed.recoveredMonthBase === 'number' ? parsed.recoveredMonthBase : INITIAL_DATA.recoveredMonthBase,
+                    recoveredSlotsMonthBase: typeof parsed.recoveredSlotsMonthBase === 'number' ? parsed.recoveredSlotsMonthBase : INITIAL_DATA.recoveredSlotsMonthBase,
+                    settings: Object.assign({}, INITIAL_DATA.settings, parsed.settings || {}),
+                    appointments: Array.isArray(parsed.appointments) ? parsed.appointments : JSON.parse(JSON.stringify(INITIAL_DATA.appointments)),
+                    waitlist: Array.isArray(parsed.waitlist) ? parsed.waitlist : JSON.parse(JSON.stringify(INITIAL_DATA.waitlist)),
+                    clients: Array.isArray(parsed.clients) ? parsed.clients : JSON.parse(JSON.stringify(INITIAL_DATA.clients))
+                };
+            } catch (err) {
+                state = JSON.parse(JSON.stringify(INITIAL_DATA));
+                persistState();
+            }
+        }
+
+        function persistState() {
+            try {
+                if (!Array.isArray(state.waitlist)) state.waitlist = [];
+                if (!Array.isArray(state.appointments)) state.appointments = [];
+                if (!Array.isArray(state.clients)) state.clients = [];
+                localStorage.setItem(STATE_STORAGE_KEY, JSON.stringify(state));
+            } catch (err) {
+                console.warn('Eroare salvare localStorage:', err);
+            }
+        }
+
+        function resetInitialData() {
+            state = JSON.parse(JSON.stringify(INITIAL_DATA));
+            selectedClientPersona = 'apt:apt-6';
+            persistState();
+            populateSettingsInputs();
+            renderAll();
+            showToast('Registrele salonului Cuza Barber Club au fost resetate.', 'info');
+        }
+
+        // ===================================================================
+        // COMUTATOR PRINCIPAL: ✂️ INTERFAȚĂ FRIZER <-> 📱 INTERFAȚĂ CLIENT
+        // ===================================================================
+        function switchPrimaryMode(mode, personaValue = null, subtab = null) {
+            currentPrimaryMode = mode;
+
+            const barberBtn = document.getElementById('mode-btn-barber');
+            const clientBtn = document.getElementById('mode-btn-client');
+            const barberView = document.getElementById('primary-view-barber');
+            const clientView = document.getElementById('primary-view-client');
+            const headerBarberActions = document.getElementById('header-barber-actions');
+
+            if (mode === 'barber') {
+                barberBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 bg-[#C89B54] text-[#14110F] shadow-sm cursor-pointer';
+                clientBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center justify-center gap-2 text-[#E5DDD0] hover:text-white relative cursor-pointer';
+
+                barberView.classList.remove('hidden');
+                clientView.classList.add('hidden');
+                headerBarberActions.classList.remove('hidden');
+            } else {
+                clientBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 bg-[#C89B54] text-[#14110F] shadow-sm relative cursor-pointer';
+                barberBtn.className = 'flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center justify-center gap-2 text-[#E5DDD0] hover:text-white cursor-pointer';
+
+                barberView.classList.add('hidden');
+                clientView.classList.remove('hidden');
+                headerBarberActions.classList.add('hidden');
+
+                if (personaValue) {
+                    selectedClientPersona = personaValue;
+                }
+                if (subtab) {
+                    switchClientSubtab(subtab);
+                }
+                populateClientPersonaSelector();
+                renderClientPortalView();
+            }
+
+            lucide.createIcons();
+        }
+
+        function openClientPortalFor(personaValue) {
+            switchPrimaryMode('client', personaValue, 'offer');
+        }
+
+        // ===================================================================
+        // UTILITAR MONOGRAMĂ AVATAR BARBERSHOP
+        // ===================================================================
+        function getAvatarMarkup(name) {
+            const parts = (name || 'CL').trim().split(/\s+/);
+            const initials = (parts[0][0] + (parts[1] ? parts[1][0] : '')).toUpperCase();
+            const palettes = [
+                'bg-[#F7F3EC] text-[#9E7432] border-[#C89B54]/45',
+                'bg-[#1E1916] text-[#D9B166] border-[#C89B54]/40',
+                'bg-emerald-50 text-emerald-900 border-emerald-200',
+                'bg-amber-50 text-amber-900 border-amber-200',
+                'bg-stone-100 text-stone-800 border-stone-300'
+            ];
+            let hash = 0;
+            for (let i = 0; i < name.length; i++) hash = name.charCodeAt(i) + ((hash << 5) - hash);
+            const cls = palettes[Math.abs(hash) % palettes.length];
+            return `<div class="w-9 h-9 rounded-full border ${cls} font-bold text-xs flex items-center justify-center shrink-0">${initials}</div>`;
+        }
+
+        // ===================================================================
+        // CALCUL SCOR POTRIVIRE & ADĂUGARE ÎN LISTA DE AȘTEPTARE
+        // ===================================================================
+        function computeMatchScore(service, windowPref, note) {
+            let score = 82;
+            const reasons = [];
+            const freeSlots = Array.isArray(state.appointments)
+                ? state.appointments.filter(a => a.status === 'cancelled')
+                : [];
+
+            if (freeSlots.length > 0 && freeSlots.some(s => s.service.toLowerCase() === service.toLowerCase())) {
+                score += 8;
+                reasons.push('Serviciu identic');
+            } else {
+                score += 4;
+                reasons.push('Durată compatibilă');
+            }
+
+            if (windowPref === 'Oricând azi' || windowPref === '13:00 - 17:00') {
+                score += 5;
+                reasons.push(`Disponibil ${windowPref}`);
+            } else {
+                reasons.push(`Interval ${windowPref}`);
+            }
+
+            if (note && note.trim().length > 3) {
+                score += 3;
+                reasons.push('Răspuns rapid');
+            }
+
+            return {
+                score: Math.min(98, Math.max(76, score)),
+                reasons
+            };
+        }
+
+        function addCandidateToWaitlist(name, phone, service, windowPref, note) {
+            if (!Array.isArray(state.waitlist)) state.waitlist = [];
+
+            const cleanName = (name || '').trim();
+            const cleanPhone = (phone || '').trim();
+            if (!cleanName || !cleanPhone) {
+                showToast('Te rugăm să completezi numele și numărul de telefon.', 'warning');
+                return null;
+            }
+
+            const { score, reasons } = computeMatchScore(service, windowPref, note);
+            const freeSlots = state.appointments.filter(a => a.status === 'cancelled');
+
+            const newEntry = {
+                id: 'wl-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+                name: cleanName,
+                phone: cleanPhone,
+                service: service || 'Pachet VIP Tuns + Barbă + Tratament Capilar',
+                window: windowPref || 'Oricând azi',
+                note: (note || '').trim(),
+                reasons: reasons,
+                matchScore: score,
+                offerSent: freeSlots.length > 0
+            };
+
+            state.waitlist.push(newEntry);
+            persistState();
+            renderAll();
+            return newEntry;
+        }
+
+        function handleAddWaitlist(event) {
+            event.preventDefault();
+            const entry = addCandidateToWaitlist(
+                document.getElementById('wl-name').value,
+                document.getElementById('wl-phone').value,
+                document.getElementById('wl-service').value,
+                document.getElementById('wl-window').value,
+                document.getElementById('wl-note').value
+            );
+
+            if (entry) {
+                document.getElementById('form-add-waitlist').reset();
+                closeModal('modal-waitlist');
+                showToast(`Clientul ${entry.name} a fost adăugat în lista de așteptare (Scor Potrivire: ${entry.matchScore}%).`, 'success');
+            }
+        }
+
+        function handleQuickInlineWaitlist(event) {
+            event.preventDefault();
+            const entry = addCandidateToWaitlist(
+                document.getElementById('inline-wl-name').value,
+                document.getElementById('inline-wl-phone').value,
+                document.getElementById('inline-wl-service').value,
+                document.getElementById('inline-wl-window').value,
+                document.getElementById('inline-wl-note').value
+            );
+
+            if (entry) {
+                event.target.reset();
+                showToast(`Clientul ${entry.name} a fost adăugat în lista de așteptare (Scor Potrivire: ${entry.matchScore}%).`, 'success');
+            }
+        }
+
+        function handleClientSelfJoinWaitlist(event) {
+            event.preventDefault();
+            const entry = addCandidateToWaitlist(
+                document.getElementById('self-wl-name').value,
+                document.getElementById('self-wl-phone').value,
+                document.getElementById('self-wl-service').value,
+                document.getElementById('self-wl-window').value,
+                'Înscris direct prin portalul salonului'
+            );
+
+            if (entry) {
+                event.target.reset();
+                selectedClientPersona = `wl:${entry.id}`;
+                populateClientPersonaSelector();
+                switchClientSubtab('offer');
+                renderClientPortalView();
+                lucide.createIcons();
+                showToast(`Te-ai înscris cu succes pe lista de așteptare ${state.businessName} (${entry.matchScore}% potrivire)!`, 'success');
+            }
+        }
+
+        function removeWaitlistCandidate(id) {
+            if (!Array.isArray(state.waitlist)) return;
+            const idx = state.waitlist.findIndex(item => item.id === id);
+            if (idx !== -1) {
+                const removedName = state.waitlist[idx].name;
+                state.waitlist.splice(idx, 1);
+                persistState();
+                renderAll();
+                showToast(`${removedName} a fost eliminat din lista de așteptare.`, 'info');
+            }
+        }
+
+        function sendSmsOfferToCandidate(id) {
+            if (!Array.isArray(state.waitlist)) return;
+            const cand = state.waitlist.find(item => item.id === id);
+            if (!cand) return;
+            cand.offerSent = true;
+            persistState();
+            renderAll();
+            showToast(`Ofertă SMS trimisă către ${cand.name} (${cand.phone})!`, 'success');
+        }
+
+        // ===================================================================
+        // ALOCARE DIN LISTA DE AȘTEPTARE -> LOC RECUPERAT
+        // ===================================================================
+        function allocateCandidateToFreeSlot(candidateId, specificSlotId = null) {
+            if (!Array.isArray(state.waitlist) || !Array.isArray(state.appointments)) return null;
+
+            const candIndex = state.waitlist.findIndex(c => c.id === candidateId);
+            if (candIndex === -1) return null;
+            const candidate = state.waitlist[candIndex];
+
+            let targetSlot = null;
+            if (specificSlotId) {
+                targetSlot = state.appointments.find(a => a.id === specificSlotId && a.status === 'cancelled');
+            }
+            if (!targetSlot) {
+                targetSlot = state.appointments
+                    .filter(a => a.status === 'cancelled')
+                    .sort((a, b) => a.time.localeCompare(b.time))[0];
+            }
+
+            if (!targetSlot) {
+                showToast('Nu există niciun loc anulat/liber astăzi.', 'warning');
+                return null;
+            }
+
+            targetSlot.client = candidate.name;
+            targetSlot.phone = candidate.phone;
+            targetSlot.visitsTag = 'Listă așteptare';
+            targetSlot.service = candidate.service;
+            targetSlot.status = 'recovered';
+            targetSlot.risk = 'low';
+            targetSlot.riskReason = 'Rezervat instantaneu din Lista de Așteptare';
+
+            state.waitlist.splice(candIndex, 1);
+            selectedClientPersona = `apt:${targetSlot.id}`;
+
+            persistState();
+            renderAll();
+            showToast(`Locul de la ${targetSlot.time} a fost rezervat de ${candidate.name}! (+${targetSlot.price} RON salvați)`, 'success');
+            return targetSlot;
+        }
+
+        function allocateTopCandidateToSlot(slotId) {
+            if (!Array.isArray(state.waitlist) || state.waitlist.length === 0) {
+                showToast('Lista de așteptare este goală. Adaugă mai întâi un client.', 'warning');
+                openWaitlistModal();
+                return;
+            }
+            const sorted = [...state.waitlist].sort((a, b) => b.matchScore - a.matchScore);
+            allocateCandidateToFreeSlot(sorted[0].id, slotId);
+        }
+
+        // ===================================================================
+        // NAVIGARE TAB-URI FRIZER
+        // ===================================================================
+        function switchBarberTab(tabName) {
+            currentBarberTab = tabName;
+            const tabs = ['dashboard', 'waitlist', 'clients', 'settings'];
+            tabs.forEach(t => {
+                const view = document.getElementById(`view-${t}`);
+                const btn = document.getElementById(`tab-${t}`);
+                if (t === tabName) {
+                    view.classList.remove('hidden');
+                    btn.className = 'tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-2 whitespace-nowrap bg-[#14110F] text-[#D9B166] shadow-xs cursor-pointer';
+                } else {
+                    view.classList.add('hidden');
+                    btn.className = 'tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap text-[#3B322C] hover:bg-white/60 cursor-pointer';
+                }
+            });
+
+            if (tabName === 'waitlist') renderWaitlistView();
+            if (tabName === 'clients') renderClientsView();
+            if (tabName === 'settings') {
+                populateSettingsInputs();
+                renderSmsPreview();
+            }
+            lucide.createIcons();
+        }
+
+        // ===================================================================
+        // RANDARE KPI-URI, CONTOARE & BANNER SALON
+        // ===================================================================
+        function renderKPIs() {
+            const apts = Array.isArray(state.appointments) ? state.appointments : [];
+            const wl = Array.isArray(state.waitlist) ? state.waitlist : [];
+
+            const activeApts = apts.filter(a => a.status !== 'cancelled');
+            const scheduledSum = activeApts.reduce((acc, item) => acc + Number(item.price || 0), 0);
+            const avgTicket = activeApts.length > 0 ? Math.round(scheduledSum / activeApts.length) : 0;
+
+            const recoveredTodayApts = apts.filter(a => a.status === 'recovered');
+            const recoveredTodaySum = recoveredTodayApts.reduce((acc, item) => acc + Number(item.price || 0), 0);
+            const totalRecoveredMonth = Number(state.recoveredMonthBase || 4850) + recoveredTodaySum;
+            const totalRecoveredSlots = Number(state.recoveredSlotsMonthBase || 38) + recoveredTodayApts.length;
+
+            const cancelledSlots = apts.filter(a => a.status === 'cancelled');
+            const confirmedCount = apts.filter(a => a.status === 'confirmed').length;
+            const pendingCount = apts.filter(a => a.status === 'pending').length;
+            const highRiskCount = apts.filter(a => a.risk === 'high' && a.status !== 'recovered').length;
+            const cancelledOrRecoveredCount = cancelledSlots.length + recoveredTodayApts.length;
+
+            const confirmRate = cancelledSlots.length === 0 ? 94.2 : Math.max(85.0, Number((((confirmedCount + recoveredTodayApts.length) / apts.length) * 100).toFixed(1)));
+
+            // Sincronizare live nume salon în toate zonele
+            document.getElementById('header-business-badge').textContent = `✂️ ${state.businessName} • 3 Posturi Active`;
+            const headerInline = document.getElementById('header-salon-inline');
+            if (headerInline) headerInline.textContent = state.businessName;
+            document.getElementById('agenda-business-name').textContent = state.businessName;
+            document.getElementById('client-portal-salon-name').textContent = state.businessName;
+            document.getElementById('client-portal-hours').textContent = state.workingHours || 'Program 09:00 – 20:00';
+            const joinTitle = document.getElementById('client-join-salon-title');
+            if (joinTitle) joinTitle.textContent = state.businessName;
+            const joinDesc = document.getElementById('client-join-salon-desc');
+            if (joinDesc) joinDesc.textContent = state.businessName;
+            const previewSender = document.getElementById('cfg-preview-sender');
+            if (previewSender) previewSender.textContent = state.businessName;
+
+            document.getElementById('tab-confirmari-badge').textContent = apts.length;
+            document.getElementById('tab-waitlist-badge').textContent = wl.length;
+
+            // Contoare filter pills
+            document.getElementById('flt-all').textContent = `Toate (${apts.length})`;
+            document.getElementById('flt-confirmed').textContent = `Confirmate (${confirmedCount})`;
+            document.getElementById('flt-pending').textContent = `În Așteptare (${pendingCount})`;
+            document.getElementById('flt-highrisk').textContent = `Risc Ridicat (${highRiskCount})`;
+            document.getElementById('flt-cancelled_recovered').textContent = `Anulate / Recuperate (${cancelledOrRecoveredCount})`;
+
+            // Badge auriu pulsant pe 📱 Interfață Client când există loc liber
+            const clientBadge = document.getElementById('client-mode-alert-badge');
+            const clientBadgeCount = document.getElementById('client-mode-alert-count');
+            if (cancelledSlots.length > 0) {
+                clientBadge.classList.remove('hidden');
+                clientBadgeCount.textContent = cancelledSlots.length === 1 ? '1 Loc Liber!' : `${cancelledSlots.length} Locuri Libere!`;
+            } else {
+                clientBadge.classList.add('hidden');
+            }
+
+            document.getElementById('kpi-scheduled-income').textContent = scheduledSum.toLocaleString('ro-RO');
+            document.getElementById('kpi-scheduled-subtitle').textContent = `${activeApts.length} programări active • medie ${avgTicket} RON/client`;
+
+            document.getElementById('kpi-recovered-income').textContent = totalRecoveredMonth.toLocaleString('ro-RO');
+            document.getElementById('kpi-recovered-subtitle').textContent = `+34% față de luna trecută • ${totalRecoveredSlots} locuri salvate`;
+
+            document.getElementById('kpi-free-count').textContent = cancelledSlots.length;
+            const freeAlert = document.getElementById('kpi-free-alert');
+            const freeSub = document.getElementById('kpi-free-subtitle');
+            if (cancelledSlots.length > 0) {
+                const lostValue = cancelledSlots.reduce((acc, item) => acc + Number(item.price || 0), 0);
+                freeAlert.classList.remove('hidden');
+                freeAlert.textContent = `${lostValue} RON de acoperit`;
+                freeSub.textContent = 'Ofertă SMS trimisă listei de așteptare';
+            } else {
+                freeAlert.classList.add('hidden');
+                freeSub.textContent = 'Toate scaunele sunt rezervate';
+            }
+
+            document.getElementById('kpi-confirm-rate').textContent = `${confirmRate}%`;
+            document.getElementById('kpi-confirm-bar').style.width = `${confirmRate}%`;
+
+            // Banner recuperare automată
+            const banner = document.getElementById('auto-recovery-banner');
+            const bannerText = document.getElementById('auto-recovery-banner-text');
+            const bannerBtn = document.getElementById('auto-recovery-banner-btn');
+            const viewClientBtn = document.getElementById('auto-recovery-view-client-btn');
+
+            if (cancelledSlots.length > 0 && wl.length > 0) {
+                const firstFree = [...cancelledSlots].sort((a, b) => a.time.localeCompare(b.time))[0];
+                const topCand = [...wl].sort((a, b) => b.matchScore - a.matchScore)[0];
+                banner.classList.remove('hidden');
+                bannerText.innerHTML = `<span class="text-[#D9B166] font-bold uppercase tracking-wider text-[11px] block">Loc eliberat în salon • ${firstFree.time} (${firstFree.price} RON)</span>
+                    Prioritizare Automată: <strong>${topCand.name}</strong> (Scor Potrivire <strong>${topCand.matchScore}%</strong> — ${topCand.service}).`;
+                bannerBtn.onclick = () => allocateCandidateToFreeSlot(topCand.id, firstFree.id);
+                viewClientBtn.onclick = () => openClientPortalFor(`wl:${topCand.id}`);
+            } else {
+                banner.classList.add('hidden');
+            }
+        }
+
+        // ===================================================================
+        // RANDARE REGISTRUL PROGRAMĂRILOR ZILNICE (FRIZER)
+        // ===================================================================
+        function setFilter(filterKey) {
+            activeFilter = filterKey;
+            const keys = ['all', 'confirmed', 'pending', 'highrisk', 'cancelled_recovered'];
+            keys.forEach(k => {
+                const el = document.getElementById(`flt-${k}`);
+                if (k === filterKey) {
+                    el.className = 'flt-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#14110F] text-[#D9B166] shadow-2xs transition cursor-pointer tabular-nums';
+                } else {
+                    el.className = 'flt-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#F7F3EC] text-[#3B322C] border border-[#E5DDD0] hover:bg-[#EFE9DF] transition cursor-pointer tabular-nums';
+                }
+            });
+            renderAppointmentsList();
+            lucide.createIcons();
+        }
+
+        function renderAppointmentsList() {
+            const container = document.getElementById('appointments-list-container');
+            const searchQ = (document.getElementById('agenda-search')?.value || '').toLowerCase().trim();
+            const apts = Array.isArray(state.appointments) ? state.appointments : [];
+            const sorted = [...apts].sort((a, b) => a.time.localeCompare(b.time));
+
+            const filtered = sorted.filter(a => {
+                let matchesTab = true;
+                if (activeFilter === 'confirmed') matchesTab = a.status === 'confirmed';
+                else if (activeFilter === 'pending') matchesTab = a.status === 'pending';
+                else if (activeFilter === 'highrisk') matchesTab = a.risk === 'high' && a.status !== 'recovered';
+                else if (activeFilter === 'cancelled_recovered') matchesTab = a.status === 'cancelled' || a.status === 'recovered';
+
+                const matchesSearch = !searchQ ||
+                    a.client.toLowerCase().includes(searchQ) ||
+                    a.time.includes(searchQ) ||
+                    a.service.toLowerCase().includes(searchQ) ||
+                    a.phone.includes(searchQ);
+                return matchesTab && matchesSearch;
+            });
+
+            container.innerHTML = '';
+            if (filtered.length === 0) {
+                container.innerHTML = `<div class="py-12 text-center text-xs text-[#6E6359]">Nicio programare nu corespunde filtrului selectat.</div>`;
+                return;
+            }
+
+            filtered.forEach(apt => {
+                let riskBadgeHtml = '';
+                if (apt.status === 'recovered') {
+                    riskBadgeHtml = `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">Validat Automat</span>`;
+                } else if (apt.risk === 'high') {
+                    riskBadgeHtml = `
+                        <button type="button" onclick="openRiskModal('${apt.id}')" title="Risc Neprezentare: ${apt.riskReason}" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 hover:bg-rose-100 text-[#991B1B] border border-rose-200 transition cursor-pointer">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#991B1B]"></span> Risc Ridicat
+                            <i data-lucide="info" class="w-3 h-3 text-[#991B1B]"></i>
+                        </button>`;
+                } else if (apt.risk === 'medium') {
+                    riskBadgeHtml = `
+                        <button type="button" onclick="openRiskModal('${apt.id}')" title="Risc Neprezentare: ${apt.riskReason}" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition cursor-pointer">
+                            <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span> Risc Mediu
+                            <i data-lucide="info" class="w-3 h-3 text-amber-700"></i>
+                        </button>`;
+                } else {
+                    riskBadgeHtml = `
+                        <button type="button" onclick="openRiskModal('${apt.id}')" title="Risc Neprezentare: ${apt.riskReason}" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 transition cursor-pointer">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span> Risc Scăzut
+                        </button>`;
+                }
+
+                let statusHtml = '';
+                let rowBg = 'hover:bg-[#FAF7F2] transition';
+                if (apt.status === 'confirmed') {
+                    statusHtml = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">Confirmat</span>`;
+                } else if (apt.status === 'pending') {
+                    statusHtml = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-200">În Așteptare</span>`;
+                } else if (apt.status === 'cancelled') {
+                    rowBg = 'bg-rose-50/45 hover:bg-rose-50/75 transition';
+                    statusHtml = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-rose-100 text-[#991B1B] border border-rose-200">Anulat — Loc Liber</span>`;
+                } else if (apt.status === 'recovered') {
+                    rowBg = 'bg-emerald-50/45 hover:bg-emerald-50/75 transition';
+                    statusHtml = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-800 text-[#D9B166] shadow-2xs">Loc Recuperat</span>`;
+                }
+
+                let actionsHtml = '';
+                if (apt.status === 'cancelled') {
+                    actionsHtml = `
+                        <button type="button" onclick="allocateTopCandidateToSlot('${apt.id}')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-gradient-to-r from-[#C89B54] to-[#D9B166] hover:from-[#D9B166] hover:to-[#E4C27D] text-[#14110F] shadow-xs transition cursor-pointer">
+                            ⚡ Alocă din Listă
+                        </button>
+                    `;
+                } else {
+                    actionsHtml = `
+                        ${apt.status === 'pending' ? `
+                            <button type="button" onclick="confirmAppointment('${apt.id}')" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 transition cursor-pointer">
+                                Confirmă
+                            </button>
+                        ` : ''}
+                        <button type="button" onclick="cancelAppointment('${apt.id}')" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-rose-50 text-[#991B1B] border border-[#E5DDD0] hover:border-rose-200 transition cursor-pointer">
+                            Anulează
+                        </button>
+                        <button type="button" onclick="openClientPortalFor('apt:${apt.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#14110F] hover:bg-[#29221E] text-[#D9B166] border border-[#C89B54]/35 transition cursor-pointer">
+                            Link Client ↗
+                        </button>
+                    `;
+                }
+
+                const cardHtml = `
+                    <div class="p-4 sm:px-5 flex flex-col xl:flex-row xl:items-center justify-between gap-3.5 ${rowBg}">
+                        <div class="flex items-start sm:items-center gap-3.5 min-w-0">
+                            <!-- Bloc Oră Barbershop -->
+                            <div class="bg-[#14110F] text-[#F7F3EC] px-3 py-2 rounded-xl text-center min-w-[74px] shrink-0 border border-[#C89B54]/35">
+                                <div class="font-extrabold text-xs sm:text-sm tabular-nums text-white">${apt.time}</div>
+                                <div class="text-[10px] font-semibold text-[#D9B166] mt-0.5 tabular-nums">${apt.duration || '60 min'}</div>
+                            </div>
+
+                            <!-- Avatar Monogramă -->
+                            ${getAvatarMarkup(apt.client)}
+
+                            <!-- Detalii Client & Pachet -->
+                            <div class="space-y-1 min-w-0">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-bold text-sm text-[#14110F]">${apt.client}</span>
+                                    <span class="text-xs text-[#6E6359] tabular-nums">${apt.phone}</span>
+                                    <span class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[#F7F3EC] text-[#6E6359] border border-[#E5DDD0]">${apt.visitsTag || 'Client'}</span>
+                                    ${riskBadgeHtml}
+                                </div>
+                                <div class="flex flex-wrap items-center gap-2 text-xs">
+                                    <span class="px-2.5 py-0.5 rounded-lg bg-[#F7F3EC] text-[#3B322C] font-medium border border-[#E5DDD0]/80">${apt.service}</span>
+                                    <span class="font-extrabold text-[#14110F] tabular-nums">${apt.price} RON</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-between xl:justify-end gap-2.5 shrink-0">
+                            ${statusHtml}
+                            <div class="inline-flex items-center gap-1.5">${actionsHtml}</div>
+                        </div>
+                    </div>
+                `;
+                container.insertAdjacentHTML('beforeend', cardHtml);
+            });
+        }
+
+        function openRiskModal(aptId) {
+            const apt = state.appointments.find(a => a.id === aptId);
+            if (!apt) return;
+
+            document.getElementById('risk-modal-subtitle').textContent = `${apt.client} • Ora ${apt.time} (${apt.service})`;
+            const badgeRow = document.getElementById('risk-modal-badge-row');
+            const actionEl = document.getElementById('risk-modal-action');
+
+            if (apt.risk === 'high') {
+                badgeRow.innerHTML = `<span class="text-xs font-semibold text-[#6E6359]">Nivel Risc Neprezentare:</span><span class="px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-[#991B1B]">Risc Ridicat</span>`;
+                actionEl.textContent = `Confirmare SMS trimisă automat cu ${state.settings.hoursHigh} ore înainte + pregătire listă de așteptare.`;
+            } else if (apt.risk === 'medium') {
+                badgeRow.innerHTML = `<span class="text-xs font-semibold text-[#6E6359]">Nivel Risc Neprezentare:</span><span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900">Risc Mediu</span>`;
+                actionEl.textContent = `SMS de confirmare programat cu ${state.settings.hoursMedium} ore înainte.`;
+            } else {
+                badgeRow.innerHTML = `<span class="text-xs font-semibold text-[#6E6359]">Nivel Risc Neprezentare:</span><span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900">Risc Scăzut</span>`;
+                actionEl.textContent = `Notificare scurtă trimisă automat cu ${state.settings.hoursLow} ore înainte.`;
+            }
+
+            document.getElementById('risk-modal-reason').textContent = apt.riskReason;
+            openModal('modal-risk-info');
+        }
+
+        function confirmAppointment(id) {
+            const apt = state.appointments.find(a => a.id === id);
+            if (!apt) return;
+            apt.status = 'confirmed';
+            apt.risk = 'low';
+            apt.riskReason = 'Prezență confirmată de client';
+            persistState();
+            renderAll();
+            showToast(`Confirmarea pentru ${apt.client} (${apt.time}) a fost înregistrată.`, 'success');
+        }
+
+        function cancelAppointment(id) {
+            const apt = state.appointments.find(a => a.id === id);
+            if (!apt) return;
+            apt.status = 'cancelled';
+
+            const topLimit = Number(state.settings.notifyTopCount || 3);
+            const sortedWaitlist = [...state.waitlist].sort((a, b) => b.matchScore - a.matchScore);
+            if (state.settings.autoNotifyOnCancel !== false) {
+                sortedWaitlist.slice(0, topLimit).forEach(cand => {
+                    cand.offerSent = true;
+                });
+            }
+
+            persistState();
+            renderAll();
+
+            if (sortedWaitlist.length > 0 && state.settings.autoNotifyOnCancel !== false) {
+                showToast(`Locul de la ${apt.time} (${apt.price} RON) este acum liber. Oferta SMS a fost trimisă către ${sortedWaitlist[0].name} (Scor Potrivire ${sortedWaitlist[0].matchScore}%).`, 'warning');
+            } else {
+                showToast(`Intervalul de la ${apt.time} a fost marcat „Anulat — Loc Liber”.`, 'warning');
+            }
+        }
+
+        // ===================================================================
+        // RANDARE LISTĂ DE AȘTEPTARE CU BARE AURII SCOR POTRIVIRE
+        // ===================================================================
+        function renderWaitlistView() {
+            const container = document.getElementById('waitlist-items-container');
+            const infoBar = document.getElementById('waitlist-free-slots-info');
+            const wl = Array.isArray(state.waitlist) ? state.waitlist : [];
+            const freeSlots = Array.isArray(state.appointments)
+                ? state.appointments.filter(a => a.status === 'cancelled').sort((a, b) => a.time.localeCompare(b.time))
+                : [];
+
+            if (freeSlots.length > 0) {
+                const slotsList = freeSlots.map(s => `<strong>${s.time}</strong> (${s.service} — ${s.price} RON)`).join(', ');
+                infoBar.innerHTML = `
+                    <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#14110F]">
+                        <span class="w-2.5 h-2.5 rounded-full bg-[#991B1B] animate-ping"></span>
+                        <span>Scaune disponibile acum: ${slotsList}</span>
+                    </div>
+                    <span class="text-xs font-bold text-emerald-900 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+                        Gata de alocare instantanee
+                    </span>
+                `;
+            } else {
+                infoBar.innerHTML = `
+                    <div class="flex items-center gap-2 text-xs sm:text-sm text-[#6E6359]">
+                        <i data-lucide="info" class="w-4 h-4 text-[#9E7432]"></i>
+                        <span>Toate intervalele de astăzi sunt ocupate momentan. Clienții de mai jos vor fi notificați automat la prima anulare.</span>
+                    </div>
+                `;
+            }
+
+            const sorted = [...wl].sort((a, b) => b.matchScore - a.matchScore);
+            container.innerHTML = '';
+
+            if (sorted.length === 0) {
+                container.innerHTML = `
+                    <div class="p-8 text-center">
+                        <p class="text-sm font-bold text-[#14110F]">Nu există clienți în lista de așteptare.</p>
+                        <p class="text-xs text-[#6E6359] mt-1">Adaugă clienți din formularul de mai sus pentru a acoperi rapid anulările.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            sorted.forEach((cand, index) => {
+                const reasonsChips = (cand.reasons || ['Serviciu compatibil', 'Răspuns rapid'])
+                    .map(r => `<span class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-[#F7F3EC] text-[#3B322C] border border-[#E5DDD0]">${r}</span>`)
+                    .join('');
+
+                const offerBadge = cand.offerSent
+                    ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#C89B54]/20 text-[#9E7432] border border-[#C89B54]/45">Ofertă SMS trimisă</span>`
+                    : `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#F7F3EC] text-[#6E6359] border border-[#E5DDD0]">În așteptare</span>`;
+
+                const itemHtml = `
+                    <div class="p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 hover:bg-[#FAF7F2] transition">
+                        <div class="flex items-start gap-3.5 flex-1">
+                            <div class="w-8 h-8 rounded-xl ${index === 0 ? 'bg-[#14110F] text-[#D9B166] border border-[#C89B54]/50' : 'bg-[#F7F3EC] text-[#3B322C] border border-[#E5DDD0]'} font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                                #${index + 1}
+                            </div>
+                            ${getAvatarMarkup(cand.name)}
+                            <div class="space-y-2 flex-1 max-w-2xl">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="text-sm font-bold text-[#14110F]">${cand.name}</span>
+                                    <span class="text-xs text-[#6E6359] tabular-nums">${cand.phone}</span>
+                                    ${offerBadge}
+                                </div>
+
+                                <!-- Bară Vizuală Aurie pentru Scor Potrivire (%) -->
+                                <div class="space-y-1">
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span class="font-semibold text-[#6E6359]">Scor Potrivire</span>
+                                        <span class="font-extrabold text-[#9E7432] tabular-nums">${cand.matchScore}%</span>
+                                    </div>
+                                    <div class="w-full h-2 rounded-full bg-[#EFE9DF] overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#9E7432] via-[#C89B54] to-[#D9B166] transition-all duration-500" style="width: ${cand.matchScore}%"></div>
+                                    </div>
+                                </div>
+
+                                <div class="text-xs text-[#3B322C]">
+                                    Dorește: <strong class="text-[#14110F]">${cand.service}</strong> &bull; Interval: <strong class="text-[#14110F]">${cand.window}</strong>
+                                    ${cand.note ? `<span class="text-[#6E6359]"> &bull; ${cand.note}</span>` : ''}
+                                </div>
+
+                                <div class="flex flex-wrap items-center gap-1.5 pt-0.5">
+                                    ${reasonsChips}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2 shrink-0">
+                            <button type="button" onclick="sendSmsOfferToCandidate('${cand.id}'); openClientPortalFor('wl:${cand.id}');" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white hover:bg-[#F7F3EC] text-[#14110F] border border-[#C89B54]/60 transition cursor-pointer">
+                                📩 Trimite Ofertă SMS
+                            </button>
+                            <button type="button" onclick="allocateCandidateToFreeSlot('${cand.id}')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold ${freeSlots.length > 0 ? 'bg-gradient-to-r from-[#C89B54] to-[#D9B166] text-[#14110F] shadow-xs' : 'bg-[#14110F] text-[#D9B166]'} transition cursor-pointer">
+                                ✅ Alocă Loc Liber
+                            </button>
+                            <button type="button" onclick="removeWaitlistCandidate('${cand.id}')" title="Elimină din listă" class="px-2.5 py-2 rounded-xl text-xs font-semibold bg-white hover:bg-rose-50 text-[#991B1B] border border-[#E5DDD0] hover:border-rose-200 transition cursor-pointer">
+                                Șterge
+                            </button>
+                        </div>
+                    </div>
+                `;
+                container.insertAdjacentHTML('beforeend', itemHtml);
+            });
+        }
+
+        // ===================================================================
+        // RANDARE CLIENȚI & ISTORIC
+        // ===================================================================
+        function renderClientsView() {
+            const tbody = document.getElementById('clients-tbody');
+            const query = (document.getElementById('clients-search').value || '').toLowerCase().trim();
+            const clients = Array.isArray(state.clients) ? state.clients : [];
+
+            const filtered = clients.filter(c =>
+                c.name.toLowerCase().includes(query) || c.phone.toLowerCase().includes(query)
+            );
+
+            tbody.innerHTML = '';
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-xs text-[#6E6359]">Niciun client găsit.</td></tr>`;
+                return;
+            }
+
+            filtered.forEach(c => {
+                let badgeClass = 'bg-emerald-50 text-emerald-800 border-emerald-200';
+                let label = 'Risc Scăzut';
+                let windowText = `Confirmare trimisă cu ${state.settings.hoursLow}h înainte`;
+
+                if (c.riskLevel === 'high') {
+                    badgeClass = 'bg-rose-50 text-[#991B1B] border-rose-200';
+                    label = 'Risc Ridicat';
+                    windowText = `Confirmare prioritară cu ${state.settings.hoursHigh}h înainte`;
+                } else if (c.riskLevel === 'medium') {
+                    badgeClass = 'bg-amber-50 text-amber-900 border-amber-200';
+                    label = 'Risc Mediu';
+                    windowText = `Confirmare trimisă cu ${state.settings.hoursMedium}h înainte`;
+                }
+
+                const row = `
+                    <tr class="hover:bg-[#FAF7F2] transition">
+                        <td class="py-3.5 px-5">
+                            <div class="flex items-center gap-3">
+                                ${getAvatarMarkup(c.name)}
+                                <span class="font-bold text-[#14110F]">${c.name}</span>
+                            </div>
+                        </td>
+                        <td class="py-3.5 px-4 text-[#6E6359] tabular-nums">${c.phone}</td>
+                        <td class="py-3.5 px-4 text-center font-bold text-[#14110F] tabular-nums">${c.totalVisits}</td>
+                        <td class="py-3.5 px-4 text-center tabular-nums">
+                            <span class="px-2 py-0.5 rounded-md text-xs font-bold ${c.pastCancels > 0 ? 'bg-rose-100 text-[#991B1B]' : 'text-[#6E6359]'}">
+                                ${c.pastCancels}
+                            </span>
+                        </td>
+                        <td class="py-3.5 px-4">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold border ${badgeClass}">
+                                ${label}
+                            </span>
+                        </td>
+                        <td class="py-3.5 px-5 text-xs font-medium text-[#3B322C]">${windowText}</td>
+                    </tr>
+                `;
+                tbody.insertAdjacentHTML('beforeend', row);
+            });
+        }
+
+        // ===================================================================
+        // SETĂRI AUTOMATIZARE
+        // ===================================================================
+        function populateSettingsInputs() {
+            document.getElementById('cfg-business-name').value = state.businessName;
+            document.getElementById('cfg-working-hours').value = state.workingHours || 'Program 09:00 – 20:00';
+            document.getElementById('cfg-auto-notify-toggle').checked = state.settings.autoNotifyOnCancel !== false;
+            document.getElementById('cfg-notify-top').value = state.settings.notifyTopCount;
+            document.getElementById('cfg-hours-high').value = state.settings.hoursHigh;
+            document.getElementById('cfg-hours-medium').value = state.settings.hoursMedium;
+            document.getElementById('cfg-hours-low').value = state.settings.hoursLow;
+            document.getElementById('cfg-sms-template').value = state.settings.smsTemplate;
+        }
+
+        function renderSmsPreview() {
+            const tpl = document.getElementById('cfg-sms-template').value;
+            const biz = document.getElementById('cfg-business-name').value || state.businessName;
+            const rendered = tpl
+                .replace('{ora}', '14:00')
+                .replace('{afacere}', biz)
+                .replace('{serviciu}', 'Pachet VIP Tuns + Barbă + Tratament Capilar')
+                .replace('{pret}', '160')
+                .replace('{link}', 'confirmare.ro/cuza/radu-1400');
+            document.getElementById('cfg-sms-preview').textContent = rendered;
+        }
+
+        function saveSettingsForm() {
+            state.businessName = document.getElementById('cfg-business-name').value.trim() || 'Cuza Barber Club';
+            state.workingHours = document.getElementById('cfg-working-hours').value.trim() || 'Program 09:00 – 20:00';
+            state.settings.autoNotifyOnCancel = document.getElementById('cfg-auto-notify-toggle').checked;
+            state.settings.notifyTopCount = document.getElementById('cfg-notify-top').value;
+            state.settings.hoursHigh = Number(document.getElementById('cfg-hours-high').value) || 24;
+            state.settings.hoursMedium = Number(document.getElementById('cfg-hours-medium').value) || 12;
+            state.settings.hoursLow = Number(document.getElementById('cfg-hours-low').value) || 6;
+            state.settings.smsTemplate = document.getElementById('cfg-sms-template').value;
+
+            persistState();
+            renderAll();
+            showToast('Setările salonului au fost salvate și aplicate live.', 'success');
+        }
+
+        // ===================================================================
+        // MOD 2: 📱 INTERFAȚĂ CLIENT (PAGINA MOBILĂ A SALONULUI)
+        // ===================================================================
+        function switchClientSubtab(subtab) {
+            currentClientSubtab = subtab;
+            const btnOffer = document.getElementById('client-subtab-offer');
+            const btnJoin = document.getElementById('client-subtab-join');
+            const viewOffer = document.getElementById('client-view-offer');
+            const viewJoin = document.getElementById('client-view-join');
+
+            if (subtab === 'offer') {
+                btnOffer.className = 'py-2 px-2.5 rounded-lg text-[11px] font-bold bg-[#C89B54] text-[#14110F] shadow-2xs transition cursor-pointer';
+                btnJoin.className = 'py-2 px-2.5 rounded-lg text-[11px] font-semibold text-[#E5DDD0] hover:text-white transition cursor-pointer';
+                viewOffer.classList.remove('hidden');
+                viewJoin.classList.add('hidden');
+                renderClientPortalView();
+            } else {
+                btnJoin.className = 'py-2 px-2.5 rounded-lg text-[11px] font-bold bg-[#C89B54] text-[#14110F] shadow-2xs transition cursor-pointer';
+                btnOffer.className = 'py-2 px-2.5 rounded-lg text-[11px] font-semibold text-[#E5DDD0] hover:text-white transition cursor-pointer';
+                viewJoin.classList.remove('hidden');
+                viewOffer.classList.add('hidden');
+            }
+            lucide.createIcons();
+        }
+
+        function populateClientPersonaSelector() {
+            const select = document.getElementById('client-portal-selector');
+            if (!select) return;
+
+            const apts = [...state.appointments].sort((a, b) => a.time.localeCompare(b.time));
+            const wl = [...state.waitlist].sort((a, b) => b.matchScore - a.matchScore);
+
+            let html = `<optgroup label="Client cu programare astăzi">`;
+            apts.forEach(a => {
+                const statusLabel = a.status === 'confirmed' ? 'Confirmat' : a.status === 'cancelled' ? 'Anulat' : a.status === 'recovered' ? 'Loc Recuperat' : 'În Așteptare';
+                html += `<option value="apt:${a.id}">${a.client} — ${a.time} (${a.price} RON • ${statusLabel})</option>`;
+            });
+            html += `</optgroup><optgroup label="Client din lista de așteptare">`;
+            wl.forEach(w => {
+                html += `<option value="wl:${w.id}">${w.name} — Listă Așteptare (Scor Potrivire ${w.matchScore}%)</option>`;
+            });
+            html += `</optgroup>`;
+
+            select.innerHTML = html;
+
+            const allValues = Array.from(select.options).map(o => o.value);
+            if (selectedClientPersona && allValues.includes(selectedClientPersona)) {
+                select.value = selectedClientPersona;
+            } else if (allValues.length > 0) {
+                selectedClientPersona = allValues[0];
+                select.value = selectedClientPersona;
+            }
+        }
+
+        function handleClientPersonaChange() {
+            const select = document.getElementById('client-portal-selector');
+            selectedClientPersona = select.value;
+            switchClientSubtab('offer');
+            renderClientPortalView();
+            lucide.createIcons();
+        }
+
+        function renderClientPortalView() {
+            const container = document.getElementById('client-view-offer');
+            const urlBar = document.getElementById('client-mobile-url');
+            if (!container || !selectedClientPersona) return;
+
+            const [type, id] = selectedClientPersona.split(':');
+
+            if (type === 'apt') {
+                const apt = state.appointments.find(a => a.id === id);
+                if (!apt) return;
+
+                const slugName = apt.client.toLowerCase().replace(/[^a-z0-9]/g, '');
+                const slugTime = apt.time.replace(':', '');
+                urlBar.textContent = `confirmare.ro/cuza/${slugName}-${slugTime}`;
+
+                if (apt.status === 'cancelled') {
+                    const sortedWl = [...state.waitlist].sort((a, b) => b.matchScore - a.matchScore);
+                    const topCandidate = sortedWl[0];
+
+                    container.innerHTML = `
+                        <div class="bg-rose-50 border border-rose-200 rounded-2xl p-4 text-center space-y-2">
+                            <div class="w-11 h-11 rounded-full bg-rose-100 text-[#991B1B] flex items-center justify-center mx-auto">
+                                <i data-lucide="calendar-x" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-editorial text-xl font-bold text-[#991B1B]">Programare Anulată</h3>
+                            <p class="text-xs text-[#3B322C] leading-relaxed">
+                                Programarea ta la <strong>${state.businessName}</strong> de astăzi de la <strong>ora ${apt.time}</strong> (${apt.service}) a fost anulată. Îți mulțumim că ne-ai anunțat din timp!
+                            </p>
+                        </div>
+
+                        ${topCandidate ? `
+                            <div class="bg-[#14110F] text-[#F7F3EC] border border-[#C89B54]/60 rounded-2xl p-4 space-y-3 shadow-lg">
+                                <div class="flex items-start gap-2.5">
+                                    <div class="w-8 h-8 rounded-xl bg-[#C89B54]/20 border border-[#C89B54]/50 text-[#D9B166] flex items-center justify-center shrink-0 mt-0.5">
+                                        <i data-lucide="zap" class="w-4 h-4"></i>
+                                    </div>
+                                    <div class="text-xs text-[#E5DDD0] leading-relaxed">
+                                        <strong class="text-[#D9B166]">Notificare automată trimisă listei de așteptare!</strong><br>
+                                        Primul client compatibil (<strong>${topCandidate.name}</strong> — Scor Potrivire ${topCandidate.matchScore}%) a primit oferta SMS pentru ora ${apt.time}.
+                                    </div>
+                                </div>
+                                <button type="button" onclick="openClientPortalFor('wl:${topCandidate.id}')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#C89B54] to-[#D9B166] hover:from-[#D9B166] hover:to-[#E4C27D] text-[#14110F] font-extrabold text-xs shadow-sm transition cursor-pointer">
+                                    Vezi oferta VIP primită de ${topCandidate.name} &rarr;
+                                </button>
+                            </div>
+                        ` : `
+                            <button type="button" onclick="switchPrimaryMode('barber')" class="w-full py-2.5 px-4 rounded-xl bg-[#14110F] text-[#D9B166] font-bold text-xs cursor-pointer">
+                                Înapoi la Confirmări
+                            </button>
+                        `}
+                    `;
+                } else if (apt.status === 'confirmed' || apt.status === 'recovered') {
+                    const isRecovered = apt.status === 'recovered';
+                    container.innerHTML = `
+                        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-800 text-[#D9B166] flex items-center justify-center shrink-0">
+                                <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <div class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-800">
+                                    ${isRecovered ? 'Loc Recuperat — Rezervare Confirmată' : 'Prezență Confirmată'}
+                                </div>
+                                <p class="text-xs text-emerald-950 mt-0.5">Scaunul tău te așteaptă astăzi la <strong>${state.businessName}</strong>!</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-[#14110F] text-[#F7F3EC] rounded-2xl p-4 border border-[#C89B54]/45 space-y-2.5 text-xs shadow-md">
+                            <div class="flex justify-between">
+                                <span class="text-[#B8AFA4]">Salon:</span>
+                                <span class="font-bold text-[#D9B166]">${state.businessName}</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-[#B8AFA4]">Client:</span>
+                                <span class="font-bold text-white">${apt.client}</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-[#B8AFA4]">Data &amp; Ora:</span>
+                                <span class="font-extrabold text-white tabular-nums">Astăzi, ${apt.time} (${apt.duration || '60 min'})</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-[#B8AFA4]">Pachet serviciu:</span>
+                                <span class="font-semibold text-[#F7F3EC] text-right">${apt.service}</span>
+                            </div>
+                            <div class="flex justify-between pt-2.5 border-t border-white/10">
+                                <span class="text-[#B8AFA4]">Tarif în salon:</span>
+                                <span class="font-extrabold text-[#D9B166] text-sm tabular-nums">${apt.price} RON</span>
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="clientPortalCancelAppointment('${apt.id}')" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-rose-50 text-[#991B1B] border border-[#E5DDD0] hover:border-rose-200 font-semibold text-xs transition cursor-pointer">
+                            ❌ Nu pot ajunge (Anulez)
+                        </button>
+                    `;
+                } else {
+                    container.innerHTML = `
+                        <!-- Balon SMS realist primit de la Cuza Barber Club -->
+                        <div class="bg-white border border-[#E5DDD0] rounded-2xl rounded-tl-sm p-3.5 text-xs text-[#3B322C] space-y-1 shadow-2xs">
+                            <div class="flex items-center justify-between text-[10px] text-[#6E6359] font-semibold">
+                                <span class="text-[#14110F] font-bold">SMS • ${state.businessName}</span>
+                                <span>Acum 2 min</span>
+                            </div>
+                            <p class="leading-relaxed">
+                                Salut <strong>${apt.client}</strong>! Confirmă programarea ta la <strong>${state.businessName}</strong> de azi, ora <strong>${apt.time}</strong>: <span class="text-[#9E7432] font-semibold underline">confirmare.ro/cuza/${slugName}-${slugTime}</span>
+                            </p>
+                        </div>
+
+                        <!-- Card Rezervare Barbershop -->
+                        <div class="bg-gradient-to-br from-[#14110F] via-[#1E1916] to-[#29221E] text-[#F7F3EC] rounded-2xl p-4 border border-[#C89B54]/50 space-y-2.5 text-xs shadow-lg">
+                            <div class="flex items-center justify-between pb-2 border-b border-white/10">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-[#D9B166]">Rezervare Salon</span>
+                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#C89B54]/20 text-[#D9B166]">În Așteptare</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-[#B8AFA4]">Ora programării:</span>
+                                <span class="font-extrabold text-white tabular-nums">Astăzi, ${apt.time} (${apt.duration || '60 min'})</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-[#B8AFA4]">Pachet ales:</span>
+                                <span class="font-semibold text-[#F7F3EC] text-right">${apt.service}</span>
+                            </div>
+                            <div class="flex justify-between pt-2 border-t border-white/10">
+                                <span class="text-[#B8AFA4]">Tarif estimat:</span>
+                                <span class="font-extrabold text-[#D9B166] text-sm tabular-nums">${apt.price} RON</span>
+                            </div>
+                        </div>
+
+                        <!-- Butoane Mari Tactile -->
+                        <div class="space-y-2.5 pt-1">
+                            <button type="button" onclick="clientPortalConfirmAppointment('${apt.id}')" class="w-full py-3.5 px-4 rounded-xl bg-emerald-800 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition cursor-pointer">
+                                ✅ Confirm Prezența
+                            </button>
+                            <button type="button" onclick="clientPortalCancelAppointment('${apt.id}')" class="w-full py-3 px-4 rounded-xl bg-white hover:bg-rose-50 text-[#991B1B] border-2 border-rose-200 font-bold text-xs sm:text-sm transition cursor-pointer">
+                                ❌ Nu pot ajunge (Anulez)
+                            </button>
+                        </div>
+                    `;
+                }
+            } else if (type === 'wl') {
+                const cand = state.waitlist.find(w => w.id === id);
+                if (!cand) return;
+
+                const slugCand = cand.name.toLowerCase().replace(/[^a-z0-9]/g, '');
+                urlBar.textContent = `confirmare.ro/cuza/${slugCand}-1400`;
+
+                const freeSlots = [...state.appointments]
+                    .filter(a => a.status === 'cancelled')
+                    .sort((a, b) => a.time.localeCompare(b.time));
+
+                const matchedSlot = freeSlots.find(s => s.service.toLowerCase() === cand.service.toLowerCase()) || freeSlots[0];
+
+                if (matchedSlot) {
+                    container.innerHTML = `
+                        <div class="bg-white border border-[#E5DDD0] rounded-2xl rounded-tl-sm p-3.5 text-xs text-[#3B322C] space-y-1 shadow-2xs">
+                            <div class="flex items-center justify-between text-[10px] text-[#6E6359]">
+                                <span class="font-bold text-[#14110F]">SMS • ${state.businessName}</span>
+                                <span>Acum</span>
+                            </div>
+                            <p class="leading-relaxed">
+                                ${state.businessName}: S-a eliberat un loc azi la ora <strong>${matchedSlot.time}</strong> (${matchedSlot.service} - ${matchedSlot.price} RON). Rezervă rapid: <span class="text-[#9E7432] font-semibold underline">confirmare.ro/cuza/${slugCand}-${matchedSlot.time.replace(':', '')}</span>
+                            </p>
+                        </div>
+
+                        <!-- Card VIP Auriu / Negru Loc Eliberat -->
+                        <div class="bg-gradient-to-br from-[#14110F] via-[#1E1916] to-[#29221E] text-[#F7F3EC] rounded-2xl p-4 shadow-xl space-y-3 border-2 border-[#C89B54]">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold bg-[#C89B54] text-[#14110F] tabular-nums">
+                                    ⚡ Loc Eliberat Acum!
+                                </span>
+                                <span class="text-[11px] font-bold text-[#D9B166] tabular-nums">
+                                    Scor Potrivire ${cand.matchScore}%
+                                </span>
+                            </div>
+
+                            <div>
+                                <h3 class="font-editorial text-xl font-bold leading-snug text-white">Salut ${cand.name}, s-a eliberat un loc la ${state.businessName}!</h3>
+                                <p class="text-[11px] text-[#B8AFA4] mt-1">Ești primul pe lista de așteptare. Rezervă scaunul înainte să fie preluat:</p>
+                            </div>
+
+                            <div class="bg-white/5 rounded-xl p-3 space-y-1.5 text-xs border border-[#C89B54]/30">
+                                <div class="flex justify-between">
+                                    <span class="text-[#B8AFA4]">Interval disponibil:</span>
+                                    <span class="font-extrabold text-white tabular-nums">Astăzi, ora ${matchedSlot.time}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-[#B8AFA4]">Pachet serviciu:</span>
+                                    <span class="font-bold text-[#F7F3EC] text-right">${matchedSlot.service}</span>
+                                </div>
+                                <div class="flex justify-between pt-1.5 border-t border-white/10">
+                                    <span class="text-[#B8AFA4]">Tarif salon:</span>
+                                    <span class="font-extrabold text-[#D9B166] text-sm tabular-nums">${matchedSlot.price} RON</span>
+                                </div>
+                            </div>
+
+                            <button type="button" onclick="clientClaimWaitlistOffer('${cand.id}', '${matchedSlot.id}')" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#C89B54] to-[#D9B166] hover:from-[#D9B166] hover:to-[#E4C27D] text-[#14110F] font-extrabold text-xs sm:text-sm shadow-md transition cursor-pointer tabular-nums">
+                                ✅ Rezervă acest loc acum (${matchedSlot.time} • ${matchedSlot.price} RON)
+                            </button>
+                        </div>
+                    `;
+                } else {
+                    container.innerHTML = `
+                        <div class="bg-white border border-[#E5DDD0] rounded-2xl p-4 space-y-3 shadow-2xs">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-[#14110F] text-[#D9B166] border border-[#C89B54]/40 flex items-center justify-center shrink-0">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E7432]">Listă de Așteptare • ${state.businessName}</span>
+                                    <h3 class="font-editorial text-xl font-bold text-[#14110F]">Salut, ${cand.name}!</h3>
+                                </div>
+                            </div>
+
+                            <p class="text-xs text-[#3B322C] leading-relaxed">
+                                Ești înscris pe lista prioritară la <strong>${state.businessName}</strong>. Te anunțăm prin SMS imediat ce se eliberează un scaun potrivit.
+                            </p>
+
+                            <div class="bg-[#FAF7F2] rounded-xl p-3.5 border border-[#E5DDD0] space-y-2 text-xs">
+                                <div class="flex justify-between">
+                                    <span class="text-[#6E6359]">Pachet dorit:</span>
+                                    <span class="font-bold text-[#14110F] text-right">${cand.service}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-[#6E6359]">Interval preferat:</span>
+                                    <span class="font-semibold text-[#3B322C]">${cand.window}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-[#6E6359]">Scor Potrivire:</span>
+                                    <span class="font-extrabold text-[#9E7432] tabular-nums">${cand.matchScore}%</span>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }
+            }
+        }
+
+        function clientPortalConfirmAppointment(aptId) {
+            confirmAppointment(aptId);
+            renderClientPortalView();
+            lucide.createIcons();
+        }
+
+        function clientPortalCancelAppointment(aptId) {
+            cancelAppointment(aptId);
+            renderClientPortalView();
+            lucide.createIcons();
+        }
+
+        function clientClaimWaitlistOffer(candId, slotId) {
+            const slot = allocateCandidateToFreeSlot(candId, slotId);
+            if (slot) {
+                populateClientPersonaSelector();
+                renderClientPortalView();
+                lucide.createIcons();
+            }
+        }
+
+        // ===================================================================
+        // ADĂUGARE PROGRAMARE NOUĂ (FRIZER)
+        // ===================================================================
+        function updateAptPrice() {
+            const sel = document.getElementById('apt-service');
+            const price = sel.options[sel.selectedIndex].getAttribute('data-price');
+            if (price) document.getElementById('apt-price').value = price;
+        }
+
+        function handleAddAppointment(event) {
+            event.preventDefault();
+            const client = document.getElementById('apt-name').value.trim();
+            const phone = document.getElementById('apt-phone').value.trim();
+            const time = document.getElementById('apt-time').value;
+            const sel = document.getElementById('apt-service');
+            const service = sel.value;
+            const duration = sel.options[sel.selectedIndex].getAttribute('data-dur') || '60 min';
+            const price = Number(document.getElementById('apt-price').value) || 160;
+            const risk = document.getElementById('apt-risk').value;
+
+            let riskReason = 'Client fidel fără anulări anterioare';
+            if (risk === 'medium') riskReason = 'Client nou, fără istoric anterior';
+            if (risk === 'high') riskReason = 'Anulări tardive în istoricul recent';
+
+            if (!Array.isArray(state.appointments)) state.appointments = [];
+            state.appointments.push({
+                id: 'apt-' + Date.now(),
+                time,
+                duration,
+                client,
+                phone,
+                visitsTag: risk === 'low' ? 'Client fidel' : 'Programare nouă',
+                service,
+                price,
+                risk,
+                riskReason,
+                status: 'pending'
+            });
+
+            persistState();
+            document.getElementById('form-add-appointment').reset();
+            closeModal('modal-appointment');
+            renderAll();
+            showToast(`Programarea pentru ${client} la ora ${time} a fost adăugată la Confirmări.`, 'success');
+        }
+
+        // ===================================================================
+        // UTILITARE MODALE & NOTIFICĂRI TOAST
+        // ===================================================================
+        function openWaitlistModal() {
+            openModal('modal-waitlist');
+            setTimeout(() => {
+                const input = document.getElementById('wl-name');
+                if (input) input.focus();
+            }, 50);
+        }
+
+        function openAppointmentModal() {
+            openModal('modal-appointment');
+            setTimeout(() => {
+                const input = document.getElementById('apt-name');
+                if (input) input.focus();
+            }, 50);
+        }
+
+        function openModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+        }
+
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+
+            let dot = 'bg-emerald-400';
+            if (type === 'warning') dot = 'bg-[#D9B166]';
+            if (type === 'info') dot = 'bg-[#C89B54]';
+
+            toast.className = 'pointer-events-auto bg-[#14110F] text-[#F7F3EC] text-xs font-medium px-4 py-3.5 rounded-2xl shadow-2xl border border-[#C89B54]/45 flex items-center gap-2.5 animate-enter';
+            toast.innerHTML = `<span class="w-2 h-2 rounded-full ${dot} shrink-0"></span><span class="leading-snug">${message}</span>`;
+
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transition = 'opacity 0.2s ease';
+                setTimeout(() => toast.remove(), 220);
+            }, 3800);
+        }
+
+        function renderAll() {
+            renderKPIs();
+            renderAppointmentsList();
+            renderWaitlistView();
+            renderClientsView();
+            populateClientPersonaSelector();
+            if (currentPrimaryMode === 'client') {
+                renderClientPortalView();
+            }
+            lucide.createIcons();
+        }
+
+        window.onload = function () {
+            loadDefensiveState();
+            renderAll();
+        };
+    </script>
+</body>
+</html>
